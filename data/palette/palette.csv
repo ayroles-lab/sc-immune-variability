@@ -1,0 +1,10 @@
+cell_type,color
+Naive CD8 T cell,#cc5010
+Naive CD4 T cell,#a50000
+Memory CD4 T cell,#e34262
+Memory CD8 T cell,#f2b63d
+NK cell,#801079
+Naive B cell,#457cd6
+Memory B cell,#221791
+CD14 monocyte,#367c03
+CD16 monocyte,#8cae59

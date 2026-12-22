@@ -1,0 +1,44 @@
+name: scv-code
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  # core numerics / data
+  - numpy=2.1
+  - pandas=2.2
+  - scipy=1.14
+  - pyarrow=21.0
+  - h5py=3.15
+  - statsmodels=0.14
+  - scikit-learn=1.8
+  - numba=0.63
+  - joblib
+  - tqdm
+  - requests
+  # single-cell
+  - scanpy=1.11
+  - anndata=0.12
+  - python-igraph
+  - leidenalg=0.11
+  - umap-learn=0.5
+  # enrichment
+  - gseapy=1.1
+  # plotting
+  - matplotlib=3.10
+  - matplotlib-venn
+  - seaborn=0.13
+  - plotly=6
+  - adjusttext
+  - networkx=3.3
+  # motif discovery for 04 (the STREME run on promoters / 3' UTRs); MEME suite
+  - meme=5.5
+  - pip
+  - pip:
+      - marimo==0.23.3
+      - pymupdf==1.27.1
+      - celltypist==1.6.3
+      - harmonypy==0.0.10
+      - shiny==1.6.0
+      - shinywidgets==0.7.1

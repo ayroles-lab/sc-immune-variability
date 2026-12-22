@@ -1,0 +1,281 @@
+{
+  "age_down_genes": {
+    "value": 2,
+    "rendered": "2",
+    "fmt": "{:d}",
+    "note": "Genes with a significant (FDR < 0.05) decrease in v with age",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 1213,
+    "recorded": "2026-12-16T15:09:11"
+  },
+  "age_maturation_interaction_genes": {
+    "value": 1,
+    "rendered": "1",
+    "fmt": "{:d}",
+    "note": "Genes whose age effect on v differs significantly (FDR < 0.05) between naive and memory lymphocytes",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 1586,
+    "recorded": "2026-12-16T15:14:08"
+  },
+  "age_maturation_tested_genes": {
+    "value": 6541,
+    "rendered": "6,541",
+    "fmt": "{:,}",
+    "note": "Genes tested in the age x naive/memory interaction model",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 1590,
+    "recorded": "2026-12-16T15:14:08"
+  },
+  "age_up_genes": {
+    "value": 50,
+    "rendered": "50",
+    "fmt": "{:d}",
+    "note": "Genes with a significant (FDR < 0.05) increase in v with age",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 1211,
+    "recorded": "2026-12-16T15:09:11"
+  },
+  "ap_one_tested": {
+    "value": 5,
+    "rendered": "5",
+    "fmt": "{:d}",
+    "note": "AP-1 family members present in the tested gene set",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 1290,
+    "recorded": "2026-12-16T15:09:12"
+  },
+  "ap_one_up": {
+    "value": 4,
+    "rendered": "4",
+    "fmt": "{:d}",
+    "note": "AP-1 family members with a significant increase in v with age",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 1292,
+    "recorded": "2026-12-16T15:09:12"
+  },
+  "cell_type_rank_rho_different_atlas": {
+    "value": 0.5532266932426687,
+    "rendered": "0.55",
+    "fmt": "{:.2f}",
+    "note": "Median Spearman rho of variability ranks over pairs of different cell types, different atlases",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 531,
+    "recorded": "2026-12-16T15:05:05"
+  },
+  "cell_type_rank_rho_same_atlas": {
+    "value": 0.7065949014495985,
+    "rendered": "0.71",
+    "fmt": "{:.2f}",
+    "note": "Median Spearman rho of variability ranks over pairs of different cell types, same atlas, disjoint individuals",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 527,
+    "recorded": "2026-12-16T15:05:05"
+  },
+  "individual_rank_rho_different_atlas": {
+    "value": 0.5799997299339963,
+    "rendered": "0.58",
+    "fmt": "{:.2f}",
+    "note": "Spearman rho of gene variability ranks between two random individuals of different healthy atlases",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 416,
+    "recorded": "2026-12-16T15:04:49"
+  },
+  "individual_rank_rho_same_atlas": {
+    "value": 0.7596210787539459,
+    "rendered": "0.76",
+    "fmt": "{:.2f}",
+    "note": "Spearman rho of gene variability ranks between two random individuals of the same healthy atlas",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 413,
+    "recorded": "2026-12-16T15:04:49"
+  },
+  "promoter_motif_max_width": {
+    "value": 12,
+    "rendered": "12",
+    "fmt": "{:d}",
+    "note": "Widest promoter motif STREME searched for (bp)",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 784,
+    "recorded": "2026-12-16T15:05:50"
+  },
+  "promoter_motif_min_width": {
+    "value": 4,
+    "rendered": "4",
+    "fmt": "{:d}",
+    "note": "Narrowest promoter motif STREME searched for (bp)",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 782,
+    "recorded": "2026-12-16T15:05:50"
+  },
+  "promoter_window_bp": {
+    "value": 60,
+    "rendered": "60",
+    "fmt": "{:d}",
+    "note": "Median length of a promoter window (bp)",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 780,
+    "recorded": "2026-12-16T15:05:50"
+  },
+  "promoter_window_genes": {
+    "value": 16455,
+    "rendered": "16,455",
+    "fmt": "{:,}",
+    "note": "Genes those promoter windows cover",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 778,
+    "recorded": "2026-12-16T15:05:50"
+  },
+  "promoter_windows": {
+    "value": 29598,
+    "rendered": "29,598",
+    "fmt": "{:,}",
+    "note": "Promoter windows STREME searched, one per transcript",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 776,
+    "recorded": "2026-12-16T15:05:50"
+  },
+  "sex_max_autosomal_abs_beta": {
+    "value": 0.23364664874203173,
+    "rendered": "0.23",
+    "fmt": "{:.2f}",
+    "note": "Largest |sex effect on v| over all autosomal genes",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 1272,
+    "recorded": "2026-12-16T15:09:12"
+  },
+  "sex_max_autosomal_gene": {
+    "value": "CCL4",
+    "rendered": "CCL4",
+    "fmt": "{}",
+    "note": "Autosomal gene with the largest |sex effect on v|",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 1274,
+    "recorded": "2026-12-16T15:09:12"
+  },
+  "sex_max_sex_chromosome_abs_beta": {
+    "value": 1.6691445388735506,
+    "rendered": "1.67",
+    "fmt": "{:.2f}",
+    "note": "Largest |sex effect on v| over X- and Y-linked genes",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 1276,
+    "recorded": "2026-12-16T15:09:12"
+  },
+  "sex_max_sex_chromosome_gene": {
+    "value": "KDM5D",
+    "rendered": "KDM5D",
+    "fmt": "{}",
+    "note": "X- or Y-linked gene with the largest |sex effect on v|",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 1279,
+    "recorded": "2026-12-16T15:09:12"
+  },
+  "sex_sig_autosomal_genes": {
+    "value": 2,
+    "rendered": "2",
+    "fmt": "{:d}",
+    "note": "Autosomal genes with a significant (FDR < 0.05) sex effect",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 1264,
+    "recorded": "2026-12-16T15:09:12"
+  },
+  "sex_sig_genes": {
+    "value": 8,
+    "rendered": "8",
+    "fmt": "{:d}",
+    "note": "Genes with a significant (FDR < 0.05) sex effect on v",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 1259,
+    "recorded": "2026-12-16T15:09:12"
+  },
+  "sex_sig_sex_chromosome_genes": {
+    "value": 6,
+    "rendered": "6",
+    "fmt": "{:d}",
+    "note": "X- or Y-linked genes with a significant (FDR < 0.05) sex effect",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 1261,
+    "recorded": "2026-12-16T15:09:12"
+  },
+  "sex_tested_autosomal_genes": {
+    "value": 6586,
+    "rendered": "6,586",
+    "fmt": "{:,}",
+    "note": "Autosomal genes with a sex coefficient",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 1253,
+    "recorded": "2026-12-16T15:09:12"
+  },
+  "sex_tested_genes": {
+    "value": 6858,
+    "rendered": "6,858",
+    "fmt": "{:,}",
+    "note": "Genes with a sex coefficient in at least one atlas",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 1251,
+    "recorded": "2026-12-16T15:09:11"
+  },
+  "sex_tested_sex_chromosome_genes": {
+    "value": 213,
+    "rendered": "213",
+    "fmt": "{:d}",
+    "note": "X- or Y-linked genes with a sex coefficient",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 1255,
+    "recorded": "2026-12-16T15:09:12"
+  },
+  "sex_unplaced_genes": {
+    "value": 59,
+    "rendered": "59",
+    "fmt": "{:d}",
+    "note": "Tested genes with no refGene chromosome assignment",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 1257,
+    "recorded": "2026-12-16T15:09:12"
+  },
+  "tata_motif_fdr": {
+    "value": 0.0002199978000219998,
+    "rendered": "0.0002",
+    "fmt": "{:.4f}",
+    "note": "GSEA FDR for promoter motif 4-YWTTTATA (TATA-box)",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 886,
+    "recorded": "2026-12-16T15:06:21"
+  },
+  "utr_genome_build": {
+    "value": "GRCh38.107",
+    "rendered": "GRCh38.107",
+    "fmt": "{}",
+    "note": "Ensembl genome build and release of the 3' UTR sequences",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 977,
+    "recorded": "2026-12-16T15:06:23"
+  },
+  "utr_motif_max_width": {
+    "value": 12,
+    "rendered": "12",
+    "fmt": "{:d}",
+    "note": "Widest 3' UTR motif STREME searched for (bp)",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 981,
+    "recorded": "2026-12-16T15:06:23"
+  },
+  "utr_motif_min_width": {
+    "value": 5,
+    "rendered": "5",
+    "fmt": "{:d}",
+    "note": "Narrowest 3' UTR motif STREME searched for (bp)",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 979,
+    "recorded": "2026-12-16T15:06:23"
+  },
+  "utr_polya_absent_frac": {
+    "value": 13.718936201133559,
+    "rendered": "14",
+    "fmt": "{:.0f}",
+    "note": "Percent of 3' UTRs lacking the canonical polyadenylation signal AAUAAA",
+    "source": "main_code/04_healthy_variability.py",
+    "line": 1031,
+    "recorded": "2026-12-16T15:06:46"
+  }
+}

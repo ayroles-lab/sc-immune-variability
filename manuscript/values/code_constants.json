@@ -1,0 +1,412 @@
+{
+  "_comment": [
+    "Constants the Methods section quotes, read straight out of the source at",
+    "build time. Unlike manuscript/values/*.json these need no rerun:",
+    "build_numbers.py greps the literal out of the named file every time the paper is",
+    "built, so a threshold changed in the code cannot silently disagree with the number",
+    "in the PDF.",
+    "Each pattern must match exactly once; a pattern that stops matching is a hard",
+    "error, which is the point -- it means the constant moved and the Methods text",
+    "needs a look.",
+    "Paths are relative to the repository root (one level above manuscript/). Most are",
+    "pipeline thresholds from main_code/00-03; the rest are the support filters and",
+    "null sizes the downstream notebooks declare as named constants, which the Methods",
+    "quotes and which no record_value would ever carry.",
+    "An optional \"type\" converts the captured literal before \"fmt\" is applied:",
+    "\"number\" evaluates it (so 100_000 can print as 100,000 with fmt \"{:,}\"), \"word\"",
+    "spells a small integer out for prose, \"percent\" multiplies a fraction by 100 (write",
+    "the % sign in the .tex), and \"log10\" gives the exponent of an exact power of ten",
+    "for text written as $10^{...}$. A literal that does not fit raises."
+  ],
+  "constants": {
+    "age_gsea_permutations": {
+      "file": "main_code/04_healthy_variability.py",
+      "pattern": "^\\s*n_p_age = ([\\d_]+)",
+      "type": "number",
+      "fmt": "{:,}",
+      "note": "Full permutation budget of the age GO GSEA (04)"
+    },
+    "age_min_obs": {
+      "file": "main_code/04_healthy_variability.py",
+      "pattern": "^\\s*_min_obs = (\\S+)",
+      "note": "Observations a dataset needs to contribute a per-gene age coefficient (04)"
+    },
+    "age_min_years": {
+      "file": "main_code/04_healthy_variability.py",
+      "pattern": "v_estimates_healthy\\.age>=(\\d+)",
+      "note": "Youngest age admitted to the age regression (04)"
+    },
+    "age_top_stratum_years": {
+      "file": "main_code/04_healthy_variability.py",
+      "pattern": "_age_bin_edges = \\[[^\\]]*?(\\d+), \\d+\\]",
+      "note": "Lower edge of the open-ended top age stratum of the balanced subsample (04)"
+    },
+    "approximation_check_draws": {
+      "file": "supp_code/compare_approximations.py",
+      "pattern": "^n_samples = (\\S+)",
+      "type": "number",
+      "fmt": "{:,}",
+      "note": "Combinations redrawn under the exact hypergeometric likelihood (supp_code)"
+    },
+    "autoimmune_gsea_max_set_size": {
+      "file": "main_code/07_autoimmune_changes.py",
+      "pattern": "^\\s*max_size=(\\d+),",
+      "note": "Largest GO term in the per-disease autoimmune GSEA (07)"
+    },
+    "autoimmune_gsea_min_set_size": {
+      "file": "main_code/07_autoimmune_changes.py",
+      "pattern": "^\\s*min_size=(\\d+),",
+      "note": "Smallest GO term in the per-disease autoimmune GSEA (07)"
+    },
+    "autoimmune_gsea_permutations": {
+      "file": "main_code/07_autoimmune_changes.py",
+      "pattern": "^\\s*n_p = ([\\d_]+)",
+      "type": "number",
+      "fmt": "{:,}",
+      "note": "Permutations of each per-disease autoimmune GSEA, which has no screening pass (07)"
+    },
+    "autoimmune_min_donors_per_arm": {
+      "file": "main_code/07_autoimmune_changes.py",
+      "pattern": "min_disease_samples=(\\d+)",
+      "note": "Donors a dataset needs in each arm to contribute an autoimmune coefficient (06)"
+    },
+    "autoimmune_null_draws": {
+      "file": "main_code/07_autoimmune_changes.py",
+      "pattern": "^\\s*n_draws = (\\S+)",
+      "type": "number",
+      "fmt": "{:,}",
+      "note": "Random draws behind the shared-gene null (06)"
+    },
+    "basis_min_col_coverage": {
+      "file": "main_code/09_variability_regulators.py",
+      "pattern": "^\\s*min_col_coverage = (\\S+)",
+      "type": "percent",
+      "fmt": "{:g}",
+      "note": "Minimum observed percent of a knockdown's column in the basis (11)"
+    },
+    "basis_min_row_coverage": {
+      "file": "main_code/09_variability_regulators.py",
+      "pattern": "^\\s*min_row_coverage = (\\S+)",
+      "type": "percent",
+      "fmt": "{:g}",
+      "note": "Minimum observed percent of a gene's row in the knockdown basis (11)"
+    },
+    "covid_gsea_max_set_size": {
+      "file": "main_code/08_COVID_changes.py",
+      "pattern": "^\\s*max_size=(\\d+),",
+      "note": "Largest GO term in the COVID GSEA (08)"
+    },
+    "covid_gsea_min_set_size": {
+      "file": "main_code/08_COVID_changes.py",
+      "pattern": "^\\s*min_size=(\\d+),",
+      "note": "Smallest GO term in the COVID GSEA (08)"
+    },
+    "covid_gsea_permutations": {
+      "file": "main_code/08_COVID_changes.py",
+      "pattern": "^\\s*n_p = ([\\d_]+)",
+      "type": "number",
+      "fmt": "{:,}",
+      "note": "Full permutation budget of the COVID GSEA (08)"
+    },
+    "covid_min_datasets": {
+      "file": "main_code/08_COVID_changes.py",
+      "pattern": "^\\s*min_qualifying_datasets = (\\S+)",
+      "note": "Datasets a gene-cell type needs before its COVID coefficients are combined (05a)"
+    },
+    "covid_min_donors_per_arm": {
+      "file": "main_code/08_COVID_changes.py",
+      "pattern": "^\\s*min_samples_per_condition = (\\S+)",
+      "note": "Donors a dataset needs in each arm to contribute a COVID coefficient (05a)"
+    },
+    "downsample_percentile": {
+      "file": "main_code/01h_downsample_targets.py",
+      "pattern": "^DOWNSAMPLE_PERCENTILE = (\\S+)",
+      "note": "Percentile of the per-sample cell-count distribution used as the target"
+    },
+    "estimation_min_umis": {
+      "file": "main_code/02a_run_variance_analysis_binom.py",
+      "pattern": "^MIN_GENE_COUNTS = (\\S+)",
+      "note": "Minimum total UMIs for estimation to be attempted (02a)"
+    },
+    "filter_max_v_sd": {
+      "file": "main_code/03_preprocess_results.py",
+      "pattern": "^\\s*max_v_sd = (\\S+)",
+      "note": "Posterior SD above which v is treated as unidentified"
+    },
+    "filter_min_pval": {
+      "file": "main_code/03_preprocess_results.py",
+      "pattern": "^\\s*min_pval = (\\S+)",
+      "note": "Goodness-of-fit p-value below which a row is dropped"
+    },
+    "filter_min_umis": {
+      "file": "main_code/03_preprocess_results.py",
+      "pattern": "^\\s*min_gene_counts = (\\S+)",
+      "note": "Rows below this many total UMIs are dropped from v_estimates.parquet"
+    },
+    "filter_min_v": {
+      "file": "main_code/03_preprocess_results.py",
+      "pattern": "^\\s*min_v = (\\S+)",
+      "note": "v at or below which the fit is degenerate and the row is dropped (03)"
+    },
+    "go_max_set_size": {
+      "file": "main_code/04_healthy_variability.py",
+      "pattern": "^\\s*go_max_set_size = (\\d+)",
+      "note": "Largest GO term scored against the healthy ranking and the age effects (04)"
+    },
+    "go_min_set_size": {
+      "file": "main_code/04_healthy_variability.py",
+      "pattern": "^\\s*go_min_set_size = (\\d+)",
+      "note": "Smallest GO term scored against the healthy ranking and the age effects (04)"
+    },
+    "gof_draws": {
+      "file": "main_code/02a_run_variance_analysis_binom.py",
+      "pattern": "^GOF_N_SAMPLES_INITIAL = (\\S+)",
+      "note": "Simulated replicates in the goodness-of-fit test (02a)"
+    },
+    "gof_draws_fallback": {
+      "file": "main_code/02a_run_variance_analysis_binom.py",
+      "pattern": "^GOF_N_SAMPLES_FALLBACK = (\\S+)",
+      "type": "number",
+      "fmt": "{:,}",
+      "note": "Simulated replicates used when a chi-square bin is empty (02a)"
+    },
+    "grid_coarse_points": {
+      "file": "main_code/02a_run_variance_analysis_binom.py",
+      "pattern": "^V_GRID_COARSE_N = (\\S+)",
+      "note": "Grid points in the coarse posterior pass"
+    },
+    "grid_fine_points": {
+      "file": "main_code/02a_run_variance_analysis_binom.py",
+      "pattern": "^V_GRID_FINE_N = (\\S+)",
+      "note": "Grid points in the refined posterior pass"
+    },
+    "grid_v_max": {
+      "file": "main_code/02a_run_variance_analysis_binom.py",
+      "pattern": "^V_GRID_MAX = (\\S+)",
+      "note": "Upper bound of the v search range"
+    },
+    "grid_v_min": {
+      "file": "main_code/02a_run_variance_analysis_binom.py",
+      "pattern": "^V_GRID_MIN = (\\S+)",
+      "note": "Lower bound of the v search range"
+    },
+    "grid_window_log_units": {
+      "file": "main_code/02a_run_variance_analysis_binom.py",
+      "pattern": "^LOG_POSTERIOR_THRESHOLD = \\(\\s*-(\\d+)\\s*\\)",
+      "note": "Log-posterior distance from the mode that bounds the fine grid (02a)"
+    },
+    "gsea_screen_cutoff": {
+      "file": "main_code/notebook_utils.py",
+      "pattern": "screen_cutoff=([\\d.]+)",
+      "note": "Screening p-value at or below which a set is rerun at the full budget (notebook_utils)"
+    },
+    "gsea_screen_permutations": {
+      "file": "main_code/notebook_utils.py",
+      "pattern": "n_p_screen=([\\d_]+)",
+      "type": "number",
+      "fmt": "{:,}",
+      "note": "Permutations of the screening pass of two_step_prerank (notebook_utils)"
+    },
+    "healthy_gene_estimate_floor": {
+      "file": "main_code/04_healthy_variability.py",
+      "pattern": "^\\s*gene_estimate_floor = (\\d+)",
+      "note": "Genes with this many surviving estimates or fewer are not ranked (04)"
+    },
+    "healthy_gsea_permutations": {
+      "file": "main_code/04_healthy_variability.py",
+      "pattern": "^\\s*n_p_final = ([\\d_]+)",
+      "type": "number",
+      "fmt": "{:,}",
+      "note": "Full permutation budget of the healthy GO GSEA (04)"
+    },
+    "healthy_individual_estimate_floor": {
+      "file": "main_code/04_healthy_variability.py",
+      "pattern": "^\\s*individual_estimate_floor = (\\d+)",
+      "note": "Individuals with this many surviving estimates or fewer are dropped from the ranking (04)"
+    },
+    "healthy_min_atlases_per_gene": {
+      "file": "main_code/04_healthy_variability.py",
+      "pattern": "^\\s*min_atlases_per_gene = (\\d+)",
+      "type": "word",
+      "note": "Healthy atlases a gene must be estimated in to be ranked (04)"
+    },
+    "healthy_rank_pseudo_observations": {
+      "file": "main_code/04_healthy_variability.py",
+      "pattern": "^\\s*rank_pseudo_observations = \\[([^\\]]+)\\]",
+      "note": "Pseudo-observations appended to each gene's ranks within a dataset (04)"
+    },
+    "link_permutations": {
+      "file": "main_code/06_true_links.py",
+      "pattern": "^\\s*n_permutations = (\\S+)",
+      "type": "number",
+      "fmt": "{:,}",
+      "note": "Knockdown-label permutations behind the link p-values (09)"
+    },
+    "max_doublet_score": {
+      "file": "main_code/01a_preprocess_data.py",
+      "pattern": "^MAX_DOUBLET_SCORE = (\\S+)",
+      "note": "Scrublet doublet-score cutoff (01a)"
+    },
+    "max_frac_cc_counts": {
+      "file": "main_code/01a_preprocess_data.py",
+      "pattern": "^MAX_FRAC_CC_COUNTS = (\\S+)",
+      "type": "percent",
+      "fmt": "{:g}",
+      "note": "Maximum percent of a cell's UMIs from cell-cycle genes (01a)"
+    },
+    "max_frac_platelet_counts": {
+      "file": "main_code/01a_preprocess_data.py",
+      "pattern": "^MAX_FRAC_PLATELET_COUNTS = (\\S+)",
+      "type": "percent",
+      "fmt": "{:g}",
+      "note": "Maximum percent of a cell's UMIs from platelet marker genes (01a)"
+    },
+    "max_hbb_counts": {
+      "file": "main_code/01a_preprocess_data.py",
+      "pattern": "^MAX_HBB_COUNTS = (\\S+)",
+      "note": "Hemoglobin UMI count at or above which a cell is dropped (01a)"
+    },
+    "max_pct_mt": {
+      "file": "main_code/01a_preprocess_data.py",
+      "pattern": "^MAX_PCT_MT = (\\S+)",
+      "note": "Maximum mitochondrial read percentage per cell (01a)"
+    },
+    "median_polish_tol_exponent": {
+      "file": "main_code/03_preprocess_results.py",
+      "pattern": "^\\s*median_polish_tol = (\\S+)",
+      "type": "log10",
+      "note": "Power of ten of the median polish convergence tolerance (03)"
+    },
+    "min_cell_frac_for_gene": {
+      "file": "main_code/01a_preprocess_data.py",
+      "pattern": "MIN_CELL_FRAC_FOR_GENE = \\(\\s+(\\S+)",
+      "type": "percent",
+      "fmt": "{:g}",
+      "note": "Percent of a sample's cells a gene must be detected in (01a)"
+    },
+    "min_cell_type_prob": {
+      "file": "main_code/01a_preprocess_data.py",
+      "pattern": "^MIN_CELL_TYPE_PROB = (\\S+)",
+      "note": "CellTypist probability below which a cell is left uncalled (01a)"
+    },
+    "min_cells_floor": {
+      "file": "main_code/01h_downsample_targets.py",
+      "pattern": "^MIN_N_CELLS = (\\S+)",
+      "note": "Floor on the per-(dataset, cell type) downsample target"
+    },
+    "min_cells_per_sample": {
+      "file": "main_code/01a_preprocess_data.py",
+      "pattern": "else (\\d+) # minimum cells per sample",
+      "note": "Cells a sample must exceed after each QC step (01a)"
+    },
+    "min_cells_per_sample_screen": {
+      "file": "main_code/01a_preprocess_data.py",
+      "pattern": "^\\s*(\\d+) if \\('Perturb' in in_file\\)",
+      "note": "Cells a CRISPRi guide sample must exceed after each QC step (01a)"
+    },
+    "min_genes_by_counts": {
+      "file": "main_code/01a_preprocess_data.py",
+      "pattern": "^MIN_GENES_BY_COUNTS = (\\S+)",
+      "note": "Minimum genes detected per cell (01a)"
+    },
+    "motif_min_set_size": {
+      "file": "main_code/04_healthy_variability.py",
+      "pattern": "^\\s*motif_min_set_size = (\\d+)",
+      "note": "Smallest motif gene set scored (04)"
+    },
+    "perturb_min_guide_cells": {
+      "file": "main_code/00_format_data.py",
+      "pattern": "^\\s*MIN_GUIDE_CELLS = (\\S+)",
+      "note": "Minimum cells for a CRISPRi guide to become a sample (00)"
+    },
+    "pli_constraint_bins": {
+      "file": "main_code/05_perturb_synthesis.py",
+      "pattern": "^\\s*n_constraint_bins = (\\d+)",
+      "note": "Equal-sized bins of the absolute knockdown score in the pLI test (05)"
+    },
+    "pli_intolerant": {
+      "file": "main_code/05_perturb_synthesis.py",
+      "pattern": "^\\s*pli_intolerant = (\\S+)",
+      "note": "pLI above which a knocked-down gene is called LoF-intolerant (05)"
+    },
+    "prior_sd": {
+      "file": "main_code/02a_run_variance_analysis_binom.py",
+      "pattern": "^V_PRIOR_SD = (\\S+)",
+      "note": "SD of the Gaussian prior on v"
+    },
+    "promoter_motif_fdr_cutoff": {
+      "file": "main_code/04_healthy_variability.py",
+      "pattern": "^\\s*promoter_motif_fdr_cutoff = (\\S+)",
+      "note": "FDR below which a promoter motif is shown (04)"
+    },
+    "promoter_motif_permutations": {
+      "file": "main_code/04_healthy_variability.py",
+      "pattern": "^\\s*n_p_motif = ([\\d_]+)",
+      "type": "number",
+      "fmt": "{:,}",
+      "note": "Full permutation budget of the promoter motif GSEA (04)"
+    },
+    "screen_gsea_max_set_size": {
+      "file": "main_code/05_perturb_synthesis.py",
+      "pattern": "^\\s*max_size=(\\d+),",
+      "note": "Largest GO Cellular Component term in the knockdown GSEA (05)"
+    },
+    "screen_gsea_min_set_size": {
+      "file": "main_code/05_perturb_synthesis.py",
+      "pattern": "^\\s*min_size=(\\d+),",
+      "note": "Smallest GO Cellular Component term in the knockdown GSEA (05)"
+    },
+    "screen_gsea_permutations": {
+      "file": "main_code/05_perturb_synthesis.py",
+      "pattern": "^\\s*n_perm_ko_gsea = ([\\d_]+)",
+      "type": "number",
+      "fmt": "{:,}",
+      "note": "Full permutation budget of the knockdown GSEA (05)"
+    },
+    "screen_min_donors_per_gene": {
+      "file": "main_code/05_perturb_synthesis.py",
+      "pattern": "^\\s*min_donors_per_gene = (\\S+)",
+      "note": "Donors a gene needs before it is scored (08, matched in 09)"
+    },
+    "screen_min_donors_per_ko": {
+      "file": "main_code/05_perturb_synthesis.py",
+      "pattern": "^\\s*min_donors_per_ko = (\\S+)",
+      "note": "Donors a knockdown needs for an aggregate score (08)"
+    },
+    "screen_min_genes_per_ko": {
+      "file": "main_code/05_perturb_synthesis.py",
+      "pattern": "^\\s*min_genes_per_ko = (\\S+)",
+      "note": "Scored genes a knockdown needs for an aggregate score (08)"
+    },
+    "screen_min_kos_per_gene": {
+      "file": "main_code/05_perturb_synthesis.py",
+      "pattern": "^\\s*min_kos_per_gene = (\\S+)",
+      "note": "Knockdowns a gene needs in a donor for a usable baseline (08, matched in 09)"
+    },
+    "transcriptome_size_exponent": {
+      "file": "main_code/01e_top_genes_and_metadata.py",
+      "pattern": "ratios\\.median\\(axis=0\\)\\*([\\d_]+)\\)",
+      "type": "log10",
+      "note": "Power of ten the median ratios are scaled by to give N per cell type (01e)"
+    },
+    "utr_motif_fdr_cutoff": {
+      "file": "main_code/04_healthy_variability.py",
+      "pattern": "^\\s*utr_motif_fdr_cutoff = (\\S+)",
+      "note": "FDR below which a 3' UTR motif is shown (04)"
+    },
+    "utr_motif_max_evalue": {
+      "file": "main_code/04_healthy_variability.py",
+      "pattern": "^\\s*max_utr_motif_evalue = (\\S+)",
+      "type": "number",
+      "fmt": "{:g}",
+      "note": "STREME E-value a 3' UTR motif must fall below to be kept (04)"
+    },
+    "utr_motif_permutations": {
+      "file": "main_code/04_healthy_variability.py",
+      "pattern": "^\\s*n_p_utr_motif = ([\\d_]+)",
+      "type": "number",
+      "fmt": "{:,}",
+      "note": "Full permutation budget of the 3' UTR motif GSEA (04)"
+    }
+  }
+}

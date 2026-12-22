@@ -1,0 +1,83 @@
+{
+  "ko_pli_chisq_p": {
+    "value": 0.0245127199237949,
+    "rendered": "0.02",
+    "fmt": "{:.2f}",
+    "note": "Chi-square p, pLI > 0.9 against the 20 abs_score bins",
+    "source": "main_code/05_perturb_synthesis.py",
+    "line": 298,
+    "recorded": "2026-12-16T14:49:09"
+  },
+  "ko_pli_knockdowns": {
+    "value": 2693,
+    "rendered": "2,693",
+    "fmt": "{:,}",
+    "note": "Scored knockdowns whose gene has a gnomAD v4.1 pLI",
+    "source": "main_code/05_perturb_synthesis.py",
+    "line": 292,
+    "recorded": "2026-12-16T14:49:09"
+  },
+  "ko_pli_overall_frac": {
+    "value": 18.75232083178611,
+    "rendered": "19",
+    "fmt": "{:.0f}",
+    "note": "Percent of scored knockdowns with pLI > 0.9",
+    "source": "main_code/05_perturb_synthesis.py",
+    "line": 294,
+    "recorded": "2026-12-16T14:49:09"
+  },
+  "ko_pli_top_bin_frac": {
+    "value": 30.37037037037037,
+    "rendered": "30",
+    "fmt": "{:.0f}",
+    "note": "Percent with pLI > 0.9 among the 5% of knockdowns with the largest abs_score",
+    "source": "main_code/05_perturb_synthesis.py",
+    "line": 296,
+    "recorded": "2026-12-16T14:49:09"
+  },
+  "perturb_genes": {
+    "value": 8838,
+    "rendered": "8,838",
+    "fmt": "{:,}",
+    "note": "Genes with a v estimate in the CRISPRi screen at Rest",
+    "source": "main_code/05_perturb_synthesis.py",
+    "line": 105,
+    "recorded": "2026-12-16T14:49:02"
+  },
+  "perturb_knockdowns": {
+    "value": 6665,
+    "rendered": "6,665",
+    "fmt": "{:,}",
+    "note": "Targeting knockdowns with a v estimate at Rest",
+    "source": "main_code/05_perturb_synthesis.py",
+    "line": 103,
+    "recorded": "2026-12-16T14:49:02"
+  },
+  "saga_lowering_kos": {
+    "value": "SUPT7L, TADA2B, TAF6L, TAF12, SGF29, SUPT20H",
+    "rendered": "SUPT7L, TADA2B, TAF6L, TAF12, SGF29, SUPT20H",
+    "fmt": "{}",
+    "note": "SAGA subunits whose knockdown lowers v, most negative score first",
+    "source": "main_code/05_perturb_synthesis.py",
+    "line": 367,
+    "recorded": "2026-12-16T14:49:23"
+  },
+  "screen_cells_per_sample": {
+    "value": 117,
+    "rendered": "117",
+    "fmt": "{:d}",
+    "note": "Cells every knockdown sample was downsampled to before estimation",
+    "source": "main_code/05_perturb_synthesis.py",
+    "line": 113,
+    "recorded": "2026-12-16T14:49:03"
+  },
+  "screen_transcriptome_size_exponent": {
+    "value": 5,
+    "rendered": "5",
+    "fmt": "{:d}",
+    "note": "Power of ten of the transcriptome size N used for the screen",
+    "source": "main_code/05_perturb_synthesis.py",
+    "line": 121,
+    "recorded": "2026-12-16T14:49:03"
+  }
+}

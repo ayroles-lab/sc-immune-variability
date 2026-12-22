@@ -1,0 +1,290 @@
+{
+  "protein_combat_genes": {
+    "value": 33,
+    "rendered": "33",
+    "fmt": "{:d}",
+    "note": "genes among the tested pairs, COMBAT",
+    "source": "supp_code/protein_spread.py",
+    "line": 551,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_combat_high_gate_r": {
+    "value": 0.025491866129311834,
+    "rendered": "0.03",
+    "fmt": "{:.2f}",
+    "note": "mean partial correlation of v with the share of cells in the top 5% of the protein, COMBAT",
+    "source": "supp_code/protein_spread.py",
+    "line": 560,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_combat_high_gate_r_mismatched": {
+    "value": 0.028204303019495763,
+    "rendered": "0.03",
+    "fmt": "{:.2f}",
+    "note": "the same against other proteins of the cell type, COMBAT",
+    "source": "supp_code/protein_spread.py",
+    "line": 558,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_combat_individuals": {
+    "value": 120,
+    "rendered": "120",
+    "fmt": "{:d}",
+    "note": "individuals with an estimate of v, COMBAT",
+    "source": "supp_code/protein_spread.py",
+    "line": 549,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_combat_pairs": {
+    "value": 66,
+    "rendered": "66",
+    "fmt": "{:d}",
+    "note": "(protein, cell type) pairs tested, COMBAT",
+    "source": "supp_code/protein_spread.py",
+    "line": 550,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_combat_spread_p": {
+    "value": 0.0002,
+    "rendered": "0.0002",
+    "fmt": "{}",
+    "note": "one-sided permutation p that own proteins exceed other proteins, COMBAT",
+    "source": "supp_code/protein_spread.py",
+    "line": 556,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_combat_spread_r": {
+    "value": 0.1842569744284943,
+    "rendered": "0.18",
+    "fmt": "{:.2f}",
+    "note": "mean partial correlation of v with its own protein's spread, COMBAT",
+    "source": "supp_code/protein_spread.py",
+    "line": 552,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_combat_spread_r_mismatched": {
+    "value": 0.046309592684057065,
+    "rendered": "0.05",
+    "fmt": "{:.2f}",
+    "note": "the same against other proteins of the cell type, COMBAT",
+    "source": "supp_code/protein_spread.py",
+    "line": 554,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_high_gate_pct": {
+    "value": 5.000000000000004,
+    "rendered": "5",
+    "fmt": "{:.0f}",
+    "note": "percent of cells above the high gate",
+    "source": "supp_code/protein_spread.py",
+    "line": 543,
+    "recorded": "2026-12-16T00:56:11"
+  },
+  "protein_max_detected_pct": {
+    "value": 98.0,
+    "rendered": "98",
+    "fmt": "{:.0f}",
+    "note": "highest share of cells above background for a protein to be tested",
+    "source": "supp_code/protein_spread.py",
+    "line": 542,
+    "recorded": "2026-12-16T00:56:11"
+  },
+  "protein_min_cells": {
+    "value": 50,
+    "rendered": "50",
+    "fmt": "{}",
+    "note": "fewest cells a protein's spread is measured on",
+    "source": "supp_code/protein_spread.py",
+    "line": 539,
+    "recorded": "2026-12-16T00:56:11"
+  },
+  "protein_min_detected_pct": {
+    "value": 2.0,
+    "rendered": "2",
+    "fmt": "{:.0f}",
+    "note": "lowest share of cells above background for a protein to be tested",
+    "source": "supp_code/protein_spread.py",
+    "line": 541,
+    "recorded": "2026-12-16T00:56:11"
+  },
+  "protein_min_individuals": {
+    "value": 30,
+    "rendered": "30",
+    "fmt": "{}",
+    "note": "individuals with an estimate of v for a pair to be tested",
+    "source": "supp_code/protein_spread.py",
+    "line": 538,
+    "recorded": "2026-12-16T00:56:11"
+  },
+  "protein_permutations": {
+    "value": 5000,
+    "rendered": "5,000",
+    "fmt": "{:,d}",
+    "note": "permutations of v between individuals",
+    "source": "supp_code/protein_spread.py",
+    "line": 545,
+    "recorded": "2026-12-16T00:56:11"
+  },
+  "protein_rna_cells": {
+    "value": 100,
+    "rendered": "100",
+    "fmt": "{}",
+    "note": "cells v is estimated from in the protein comparison",
+    "source": "supp_code/protein_spread.py",
+    "line": 540,
+    "recorded": "2026-12-16T00:56:11"
+  },
+  "protein_splits": {
+    "value": 3,
+    "rendered": "3",
+    "fmt": "{}",
+    "note": "random splits of each individual's cells",
+    "source": "supp_code/protein_spread.py",
+    "line": 544,
+    "recorded": "2026-12-16T00:56:11"
+  },
+  "protein_stephenson_genes": {
+    "value": 27,
+    "rendered": "27",
+    "fmt": "{:d}",
+    "note": "genes among the tested pairs, Stephenson et al.",
+    "source": "supp_code/protein_spread.py",
+    "line": 551,
+    "recorded": "2026-12-16T00:56:11"
+  },
+  "protein_stephenson_high_gate_r": {
+    "value": 0.01203093945133942,
+    "rendered": "0.01",
+    "fmt": "{:.2f}",
+    "note": "mean partial correlation of v with the share of cells in the top 5% of the protein, Stephenson et al.",
+    "source": "supp_code/protein_spread.py",
+    "line": 560,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_stephenson_high_gate_r_mismatched": {
+    "value": 0.009845774722190084,
+    "rendered": "0.01",
+    "fmt": "{:.2f}",
+    "note": "the same against other proteins of the cell type, Stephenson et al.",
+    "source": "supp_code/protein_spread.py",
+    "line": 558,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_stephenson_individuals": {
+    "value": 102,
+    "rendered": "102",
+    "fmt": "{:d}",
+    "note": "individuals with an estimate of v, Stephenson et al.",
+    "source": "supp_code/protein_spread.py",
+    "line": 549,
+    "recorded": "2026-12-16T00:56:11"
+  },
+  "protein_stephenson_pairs": {
+    "value": 47,
+    "rendered": "47",
+    "fmt": "{:d}",
+    "note": "(protein, cell type) pairs tested, Stephenson et al.",
+    "source": "supp_code/protein_spread.py",
+    "line": 550,
+    "recorded": "2026-12-16T00:56:11"
+  },
+  "protein_stephenson_spread_p": {
+    "value": 0.0002,
+    "rendered": "0.0002",
+    "fmt": "{}",
+    "note": "one-sided permutation p that own proteins exceed other proteins, Stephenson et al.",
+    "source": "supp_code/protein_spread.py",
+    "line": 556,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_stephenson_spread_r": {
+    "value": 0.09355528724827106,
+    "rendered": "0.09",
+    "fmt": "{:.2f}",
+    "note": "mean partial correlation of v with its own protein's spread, Stephenson et al.",
+    "source": "supp_code/protein_spread.py",
+    "line": 552,
+    "recorded": "2026-12-16T00:56:11"
+  },
+  "protein_stephenson_spread_r_mismatched": {
+    "value": 0.025179186550274436,
+    "rendered": "0.03",
+    "fmt": "{:.2f}",
+    "note": "the same against other proteins of the cell type, Stephenson et al.",
+    "source": "supp_code/protein_spread.py",
+    "line": 554,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_yoshida_genes": {
+    "value": 9,
+    "rendered": "9",
+    "fmt": "{:d}",
+    "note": "genes among the tested pairs, Yoshida et al.",
+    "source": "supp_code/protein_spread.py",
+    "line": 551,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_yoshida_high_gate_r": {
+    "value": 0.01958163848486409,
+    "rendered": "0.02",
+    "fmt": "{:.2f}",
+    "note": "mean partial correlation of v with the share of cells in the top 5% of the protein, Yoshida et al.",
+    "source": "supp_code/protein_spread.py",
+    "line": 560,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_yoshida_high_gate_r_mismatched": {
+    "value": 0.0886854164993082,
+    "rendered": "0.09",
+    "fmt": "{:.2f}",
+    "note": "the same against other proteins of the cell type, Yoshida et al.",
+    "source": "supp_code/protein_spread.py",
+    "line": 558,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_yoshida_individuals": {
+    "value": 60,
+    "rendered": "60",
+    "fmt": "{:d}",
+    "note": "individuals with an estimate of v, Yoshida et al.",
+    "source": "supp_code/protein_spread.py",
+    "line": 549,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_yoshida_pairs": {
+    "value": 16,
+    "rendered": "16",
+    "fmt": "{:d}",
+    "note": "(protein, cell type) pairs tested, Yoshida et al.",
+    "source": "supp_code/protein_spread.py",
+    "line": 550,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_yoshida_spread_p": {
+    "value": 0.003,
+    "rendered": "0.003",
+    "fmt": "{}",
+    "note": "one-sided permutation p that own proteins exceed other proteins, Yoshida et al.",
+    "source": "supp_code/protein_spread.py",
+    "line": 556,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_yoshida_spread_r": {
+    "value": 0.17936889495595099,
+    "rendered": "0.18",
+    "fmt": "{:.2f}",
+    "note": "mean partial correlation of v with its own protein's spread, Yoshida et al.",
+    "source": "supp_code/protein_spread.py",
+    "line": 552,
+    "recorded": "2026-12-16T00:56:12"
+  },
+  "protein_yoshida_spread_r_mismatched": {
+    "value": 0.0930904066829628,
+    "rendered": "0.09",
+    "fmt": "{:.2f}",
+    "note": "the same against other proteins of the cell type, Yoshida et al.",
+    "source": "supp_code/protein_spread.py",
+    "line": 554,
+    "recorded": "2026-12-16T00:56:12"
+  }
+}

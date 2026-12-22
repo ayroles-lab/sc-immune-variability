@@ -1,0 +1,128 @@
+Dataset,cell_type,n_target
+1K1K,CD14 monocyte,100
+1K1K,CD16 monocyte,100
+1K1K,Memory B cell,100
+1K1K,Memory CD4 T cell,115
+1K1K,Memory CD8 T cell,100
+1K1K,NK cell,100
+1K1K,Naive B cell,100
+1K1K,Naive CD4 T cell,223
+1K1K,Naive CD8 T cell,100
+AIDA,CD14 monocyte,223
+AIDA,CD16 monocyte,100
+AIDA,Memory B cell,100
+AIDA,Memory CD4 T cell,183
+AIDA,Memory CD8 T cell,122
+AIDA,NK cell,148
+AIDA,Naive B cell,100
+AIDA,Naive CD4 T cell,201
+AIDA,Naive CD8 T cell,100
+CD4_Perturb,CD4 T cell,117
+CIMA,CD14 monocyte,364
+CIMA,CD16 monocyte,104
+CIMA,Memory B cell,250
+CIMA,Memory CD4 T cell,714
+CIMA,Memory CD8 T cell,548
+CIMA,NK cell,500
+CIMA,Naive B cell,225
+CIMA,Naive CD4 T cell,1308
+CIMA,Naive CD8 T cell,386
+COVID_COMBAT,CD14 monocyte,931
+COVID_COMBAT,CD16 monocyte,100
+COVID_COMBAT,Memory B cell,100
+COVID_COMBAT,Memory CD4 T cell,319
+COVID_COMBAT,Memory CD8 T cell,251
+COVID_COMBAT,NK cell,159
+COVID_COMBAT,Naive B cell,100
+COVID_COMBAT,Naive CD4 T cell,510
+COVID_COMBAT,Naive CD8 T cell,100
+COVID_Cambridge,CD14 monocyte,100
+COVID_Cambridge,CD16 monocyte,100
+COVID_Cambridge,Memory B cell,100
+COVID_Cambridge,Memory CD4 T cell,156
+COVID_Cambridge,Memory CD8 T cell,146
+COVID_Cambridge,NK cell,199
+COVID_Cambridge,Naive B cell,100
+COVID_Cambridge,Naive CD4 T cell,148
+COVID_Cambridge,Naive CD8 T cell,100
+COVID_Pediatric,CD14 monocyte,154
+COVID_Pediatric,CD16 monocyte,100
+COVID_Pediatric,Memory B cell,100
+COVID_Pediatric,Memory CD4 T cell,194
+COVID_Pediatric,Memory CD8 T cell,194
+COVID_Pediatric,NK cell,180
+COVID_Pediatric,Naive B cell,158
+COVID_Pediatric,Naive CD4 T cell,495
+COVID_Pediatric,Naive CD8 T cell,136
+COVID_SC4,CD14 monocyte,274
+COVID_SC4,CD16 monocyte,100
+COVID_SC4,Memory B cell,100
+COVID_SC4,Memory CD4 T cell,219
+COVID_SC4,Memory CD8 T cell,223
+COVID_SC4,NK cell,100
+COVID_SC4,Naive B cell,120
+COVID_SC4,Naive CD4 T cell,210
+COVID_SC4,Naive CD8 T cell,100
+COVID_ZSFG,CD14 monocyte,662
+COVID_ZSFG,CD16 monocyte,100
+COVID_ZSFG,Memory B cell,100
+COVID_ZSFG,Memory CD4 T cell,186
+COVID_ZSFG,Memory CD8 T cell,208
+COVID_ZSFG,NK cell,193
+COVID_ZSFG,Naive B cell,104
+COVID_ZSFG,Naive CD4 T cell,308
+COVID_ZSFG,Naive CD8 T cell,100
+HIHA,CD14 monocyte,1494
+HIHA,CD16 monocyte,215
+HIHA,Memory B cell,353
+HIHA,Memory CD4 T cell,1787
+HIHA,Memory CD8 T cell,634
+HIHA,NK cell,670
+HIHA,Naive B cell,430
+HIHA,Naive CD4 T cell,1862
+HIHA,Naive CD8 T cell,450
+ImmOfAging,CD14 monocyte,629
+ImmOfAging,CD16 monocyte,100
+ImmOfAging,Memory B cell,324
+ImmOfAging,Memory CD4 T cell,1568
+ImmOfAging,Memory CD8 T cell,548
+ImmOfAging,NK cell,1188
+ImmOfAging,Naive B cell,545
+ImmOfAging,Naive CD4 T cell,1579
+ImmOfAging,Naive CD8 T cell,203
+InflammationAtlas,CD14 monocyte,408
+InflammationAtlas,CD16 monocyte,100
+InflammationAtlas,Memory B cell,100
+InflammationAtlas,Memory CD4 T cell,401
+InflammationAtlas,Memory CD8 T cell,248
+InflammationAtlas,NK cell,207
+InflammationAtlas,Naive B cell,100
+InflammationAtlas,Naive CD4 T cell,520
+InflammationAtlas,Naive CD8 T cell,100
+RA_ALTRA,CD14 monocyte,1180
+RA_ALTRA,CD16 monocyte,217
+RA_ALTRA,Memory B cell,283
+RA_ALTRA,Memory CD4 T cell,1837
+RA_ALTRA,Memory CD8 T cell,802
+RA_ALTRA,NK cell,710
+RA_ALTRA,Naive B cell,361
+RA_ALTRA,Naive CD4 T cell,2004
+RA_ALTRA,Naive CD8 T cell,343
+SLE_CLUES,CD14 monocyte,625
+SLE_CLUES,CD16 monocyte,100
+SLE_CLUES,Memory B cell,100
+SLE_CLUES,Memory CD4 T cell,193
+SLE_CLUES,Memory CD8 T cell,147
+SLE_CLUES,NK cell,168
+SLE_CLUES,Naive B cell,150
+SLE_CLUES,Naive CD4 T cell,290
+SLE_CLUES,Naive CD8 T cell,143
+SLE_Pediatric,CD14 monocyte,316
+SLE_Pediatric,CD16 monocyte,100
+SLE_Pediatric,Memory B cell,100
+SLE_Pediatric,Memory CD4 T cell,420
+SLE_Pediatric,Memory CD8 T cell,196
+SLE_Pediatric,NK cell,166
+SLE_Pediatric,Naive B cell,196
+SLE_Pediatric,Naive CD4 T cell,462
+SLE_Pediatric,Naive CD8 T cell,417

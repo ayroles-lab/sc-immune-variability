@@ -1,0 +1,29 @@
+{
+  "transcriptome_size_max": {
+    "value": 1.49739,
+    "rendered": "1.50",
+    "fmt": "{:.2f}",
+    "note": "Largest per-cell-type transcriptome size N_t, in units of 1e5 molecules",
+    "source": "supp_code/plot_transcriptome_size.py",
+    "line": 90,
+    "recorded": "2026-12-16T00:44:53"
+  },
+  "transcriptome_size_min": {
+    "value": 0.7315,
+    "rendered": "0.73",
+    "fmt": "{:.2f}",
+    "note": "Smallest per-cell-type transcriptome size N_t, in units of 1e5 molecules",
+    "source": "supp_code/plot_transcriptome_size.py",
+    "line": 88,
+    "recorded": "2026-12-16T00:44:53"
+  },
+  "transcriptome_size_samples": {
+    "value": 2777,
+    "rendered": "2,777",
+    "fmt": "{:,d}",
+    "note": "Samples with all nine cell types behind the per-cell-type transcriptome size",
+    "source": "supp_code/plot_transcriptome_size.py",
+    "line": 86,
+    "recorded": "2026-12-16T00:44:53"
+  }
+}

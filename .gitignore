@@ -1,0 +1,6 @@
+# Installed as .gitignore in the public sc-immune-variability repository.
+__pycache__/
+__marimo__/
+.ipynb_checkpoints/
+slurm_outs/
+*.out

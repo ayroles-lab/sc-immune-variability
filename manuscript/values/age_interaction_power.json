@@ -1,0 +1,65 @@
+{
+  "age_power_at_typical_slope": {
+    "value": 0.0,
+    "rendered": "0",
+    "fmt": "{:.0f}",
+    "note": "Interaction power (%) at the spiked size nearest the typical age slope",
+    "source": "supp_code/age_interaction_power.py",
+    "line": 370,
+    "recorded": "2026-12-16T15:25:58"
+  },
+  "age_power_delta_max": {
+    "value": 0.04,
+    "rendered": "0.04",
+    "fmt": "{:.2f}",
+    "note": "Largest spiked interaction (v per year)",
+    "source": "supp_code/age_interaction_power.py",
+    "line": 366,
+    "recorded": "2026-12-16T15:25:58"
+  },
+  "age_power_half_delta": {
+    "value": 0.03,
+    "rendered": "0.030",
+    "fmt": "{:.3f}",
+    "note": "Smallest spiked interaction (v per year) detected in at least half the spiked genes",
+    "source": "supp_code/age_interaction_power.py",
+    "line": 373,
+    "recorded": "2026-12-16T15:25:58"
+  },
+  "age_power_max_false_hits": {
+    "value": 3,
+    "rendered": "3",
+    "fmt": "{:d}",
+    "note": "Most unspiked genes at FDR < 0.05 in any run",
+    "source": "supp_code/age_interaction_power.py",
+    "line": 375,
+    "recorded": "2026-12-16T15:25:58"
+  },
+  "age_power_replicates": {
+    "value": 2,
+    "rendered": "2",
+    "fmt": "{:d}",
+    "note": "Shuffle and spike-in replicates per interaction size",
+    "source": "supp_code/age_interaction_power.py",
+    "line": 364,
+    "recorded": "2026-12-16T15:25:58"
+  },
+  "age_power_spike_percent": {
+    "value": 5,
+    "rendered": "5",
+    "fmt": "{:d}",
+    "note": "Percent of genes given a known age x memory interaction",
+    "source": "supp_code/age_interaction_power.py",
+    "line": 362,
+    "recorded": "2026-12-16T15:25:58"
+  },
+  "age_power_typical_slope": {
+    "value": 0.006059357201962837,
+    "rendered": "0.006",
+    "fmt": "{:.3f}",
+    "note": "Median per-atlas age slope of the significant age genes (v per year)",
+    "source": "supp_code/age_interaction_power.py",
+    "line": 368,
+    "recorded": "2026-12-16T15:25:58"
+  }
+}

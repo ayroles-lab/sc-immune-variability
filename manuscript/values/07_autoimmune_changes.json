@@ -1,0 +1,209 @@
+{
+  "autoimmune_donors": {
+    "value": 382,
+    "rendered": "382",
+    "fmt": "{:d}",
+    "note": "Donors with an autoimmune diagnosis across the four cohorts",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 127,
+    "recorded": "2026-12-21T16:13:36"
+  },
+  "autoimmune_genes_tested": {
+    "value": 3010,
+    "rendered": "3,010",
+    "fmt": "{:,}",
+    "note": "Genes with at least one testable (gene, cell type) combination",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 336,
+    "recorded": "2026-12-21T16:19:24"
+  },
+  "autoimmune_glucocorticoid_rank": {
+    "value": 7,
+    "rendered": "7",
+    "fmt": "{:d}",
+    "note": "Rank of \"Response To Glucocorticoid\" among enriched terms in the shared more-variable set",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 721,
+    "recorded": "2026-12-21T16:21:10"
+  },
+  "autoimmune_healthy_donors": {
+    "value": 198,
+    "rendered": "198",
+    "fmt": "{:d}",
+    "note": "Healthy donors in the four autoimmune cohorts",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 136,
+    "recorded": "2026-12-21T16:13:37"
+  },
+  "autoimmune_shared_expected": {
+    "value": 73.56992025684562,
+    "rendered": "74",
+    "fmt": "{:.0f}",
+    "note": "Expected 3-way overlap of the top_n more-variable sets under the cell-types-matched null",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 644,
+    "recorded": "2026-12-21T16:21:06"
+  },
+  "autoimmune_shared_p_exp": {
+    "value": 26,
+    "rendered": "26",
+    "fmt": "{:d}",
+    "note": "Order of magnitude of the exact (Poisson-binomial) p for the 3-way more-variable overlap",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 647,
+    "recorded": "2026-12-21T16:21:06"
+  },
+  "autoimmune_shared_terms": {
+    "value": 62,
+    "rendered": "62",
+    "fmt": "{:d}",
+    "note": "GO Biological Process terms enriched (FDR < 0.05) in the shared more-variable gene set",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 705,
+    "recorded": "2026-12-21T16:21:09"
+  },
+  "autoimmune_shared_top_fdr_exp": {
+    "value": 4,
+    "rendered": "4",
+    "fmt": "{:d}",
+    "note": "Order of magnitude of the FDR of the top shared-set GO term",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 711,
+    "recorded": "2026-12-21T16:21:09"
+  },
+  "autoimmune_shared_top_term": {
+    "value": "Antigen processing and presentation of endogenous peptide antigen",
+    "rendered": "Antigen processing and presentation of endogenous peptide antigen",
+    "fmt": "{}",
+    "note": "Most significantly enriched GO term in the shared more-variable gene set",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 708,
+    "recorded": "2026-12-21T16:21:09"
+  },
+  "autoimmune_shared_up": {
+    "value": 165,
+    "rendered": "165",
+    "fmt": "{:d}",
+    "note": "Genes in the top-N more-variable set of all three autoimmune disease groups",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 491,
+    "recorded": "2026-12-21T16:20:55"
+  },
+  "autoimmune_top_n": {
+    "value": 500,
+    "rendered": "500",
+    "fmt": "{:d}",
+    "note": "Genes taken per direction per disease when building the balanced shared set",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 489,
+    "recorded": "2026-12-21T16:20:55"
+  },
+  "other_ai_donors": {
+    "value": 116,
+    "rendered": "116",
+    "fmt": "{:d}",
+    "note": "Donors in the pooled other-autoimmune group",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 134,
+    "recorded": "2026-12-21T16:13:37"
+  },
+  "other_ai_sig_down": {
+    "value": 31,
+    "rendered": "31",
+    "fmt": "{:d}",
+    "note": "Genes significantly less variable in other autoimmune disease (FDR < 0.05, any cell type)",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 354,
+    "recorded": "2026-12-21T16:19:27"
+  },
+  "other_ai_sig_up": {
+    "value": 401,
+    "rendered": "401",
+    "fmt": "{:d}",
+    "note": "Genes significantly more variable in other autoimmune disease (FDR < 0.05, any cell type)",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 352,
+    "recorded": "2026-12-21T16:19:26"
+  },
+  "other_ai_up_frac": {
+    "value": 80.47026279391424,
+    "rendered": "80",
+    "fmt": "{:.0f}",
+    "note": "Percent of tested (gene, cell type) combinations with a positive other-autoimmune beta",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 342,
+    "recorded": "2026-12-21T16:19:25"
+  },
+  "ra_donors": {
+    "value": 59,
+    "rendered": "59",
+    "fmt": "{:d}",
+    "note": "Rheumatoid arthritis donors",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 132,
+    "recorded": "2026-12-21T16:13:37"
+  },
+  "ra_sig_down": {
+    "value": 16,
+    "rendered": "16",
+    "fmt": "{:d}",
+    "note": "Genes significantly less variable in RA (FDR < 0.05, any cell type)",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 350,
+    "recorded": "2026-12-21T16:19:26"
+  },
+  "ra_sig_up": {
+    "value": 49,
+    "rendered": "49",
+    "fmt": "{:d}",
+    "note": "Genes significantly more variable in RA (FDR < 0.05, any cell type)",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 348,
+    "recorded": "2026-12-21T16:19:26"
+  },
+  "ra_up_frac": {
+    "value": 47.2281908036098,
+    "rendered": "47",
+    "fmt": "{:.0f}",
+    "note": "Percent of tested (gene, cell type) combinations with a positive RA beta",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 340,
+    "recorded": "2026-12-21T16:19:25"
+  },
+  "sle_donors": {
+    "value": 207,
+    "rendered": "207",
+    "fmt": "{:d}",
+    "note": "Lupus donors",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 130,
+    "recorded": "2026-12-21T16:13:36"
+  },
+  "sle_sig_down": {
+    "value": 15,
+    "rendered": "15",
+    "fmt": "{:d}",
+    "note": "Genes significantly less variable in lupus (FDR < 0.05, any cell type)",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 346,
+    "recorded": "2026-12-21T16:19:26"
+  },
+  "sle_sig_up": {
+    "value": 264,
+    "rendered": "264",
+    "fmt": "{:d}",
+    "note": "Genes significantly more variable in lupus (FDR < 0.05, any cell type)",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 344,
+    "recorded": "2026-12-21T16:19:26"
+  },
+  "sle_up_frac": {
+    "value": 74.26846261031119,
+    "rendered": "74",
+    "fmt": "{:.0f}",
+    "note": "Percent of tested (gene, cell type) combinations with a positive lupus beta",
+    "source": "main_code/07_autoimmune_changes.py",
+    "line": 338,
+    "recorded": "2026-12-21T16:19:25"
+  }
+}

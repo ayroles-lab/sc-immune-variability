@@ -1,0 +1,65 @@
+{
+  "regulator_autoimmune_top_ko": {
+    "value": "LARP4",
+    "rendered": "LARP4",
+    "fmt": "{}",
+    "note": "Knockdown with the smallest permutation p-value in the autoimmune signature",
+    "source": "main_code/09_variability_regulators.py",
+    "line": 543,
+    "recorded": "2026-12-16T15:23:07"
+  },
+  "regulator_basis_genes": {
+    "value": 683,
+    "rendered": "683",
+    "fmt": "{:,}",
+    "note": "Target genes in the pruned CRISPRi basis",
+    "source": "main_code/09_variability_regulators.py",
+    "line": 206,
+    "recorded": "2026-12-16T15:14:50"
+  },
+  "regulator_basis_imputed_frac": {
+    "value": 32.09847379931005,
+    "rendered": "32",
+    "fmt": "{:.0f}",
+    "note": "Percent of the pruned basis filled with the null value because that link was never measured",
+    "source": "main_code/09_variability_regulators.py",
+    "line": 210,
+    "recorded": "2026-12-16T15:14:50"
+  },
+  "regulator_basis_kos": {
+    "value": 2597,
+    "rendered": "2,597",
+    "fmt": "{:,}",
+    "note": "Knockdowns in the pruned CRISPRi basis",
+    "source": "main_code/09_variability_regulators.py",
+    "line": 208,
+    "recorded": "2026-12-16T15:14:50"
+  },
+  "regulator_covid_top_ko": {
+    "value": "IKZF4",
+    "rendered": "IKZF4",
+    "fmt": "{}",
+    "note": "Knockdown with the smallest permutation p-value in the COVID signature",
+    "source": "main_code/09_variability_regulators.py",
+    "line": 388,
+    "recorded": "2026-12-16T15:18:48"
+  },
+  "regulator_fdr_cutoff": {
+    "value": 0.1,
+    "rendered": "0.10",
+    "fmt": "{:.2f}",
+    "note": "FDR at which a knockdown is labelled in the signature figures",
+    "source": "main_code/09_variability_regulators.py",
+    "line": 386,
+    "recorded": "2026-12-16T15:18:48"
+  },
+  "regulator_permutations": {
+    "value": 500000,
+    "rendered": "500,000",
+    "fmt": "{:,}",
+    "note": "Case-control label permutations behind the knockdown-weight FDRs",
+    "source": "main_code/09_variability_regulators.py",
+    "line": 384,
+    "recorded": "2026-12-16T15:18:48"
+  }
+}

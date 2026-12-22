@@ -1,0 +1,47 @@
+{
+  "covid_gsea_top_fdr": {
+    "value": 0.06753604011421407,
+    "rendered": "0.068",
+    "fmt": "{:.2g}",
+    "note": "FDR of the most significant COVID GSEA term",
+    "source": "main_code/08_COVID_changes.py",
+    "line": 450,
+    "recorded": "2026-12-16T14:55:04"
+  },
+  "covid_gsea_top_term": {
+    "value": "Defense response to virus",
+    "rendered": "Defense response to virus",
+    "fmt": "{}",
+    "note": "Most significant GO term in the GSEA on the cell-type-averaged signed COVID ranking",
+    "source": "main_code/08_COVID_changes.py",
+    "line": 447,
+    "recorded": "2026-12-16T14:55:04"
+  },
+  "covid_more_variable_frac": {
+    "value": 54.609053497942384,
+    "rendered": "55",
+    "fmt": "{:.0f}",
+    "note": "Percent of genes with a positive COVID beta (more variable in COVID)",
+    "source": "main_code/08_COVID_changes.py",
+    "line": 359,
+    "recorded": "2026-12-16T14:54:58"
+  },
+  "covid_sig_increasing_frac": {
+    "value": 69.17808219178082,
+    "rendered": "69",
+    "fmt": "{:.0f}",
+    "note": "Percent of significant (FDR < 0.05) gene x cell type COVID changes that increase v",
+    "source": "main_code/08_COVID_changes.py",
+    "line": 363,
+    "recorded": "2026-12-16T14:54:59"
+  },
+  "stat_one_tested_cell_types": {
+    "value": 6,
+    "rendered": "6",
+    "fmt": "{:d}",
+    "note": "Cell types where STAT1 has a COVID coefficient",
+    "source": "main_code/08_COVID_changes.py",
+    "line": 632,
+    "recorded": "2026-12-16T14:55:07"
+  }
+}

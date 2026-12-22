@@ -1,0 +1,762 @@
+dataset,cluster,label
+1K1K,0,Memory CD4 T cell
+1K1K,1,Naive CD4 T cell
+1K1K,2,-
+1K1K,3,Naive CD4 T cell
+1K1K,4,Naive B cell
+1K1K,5,Naive CD4 T cell
+1K1K,6,NK cell
+1K1K,7,-
+1K1K,8,Memory CD8 T cell
+1K1K,9,-
+1K1K,10,NK cell
+1K1K,11,Naive CD8 T cell
+1K1K,12,Naive CD4 T cell
+1K1K,13,Memory B cell
+1K1K,14,NK cell
+1K1K,15,Memory CD4 T cell
+1K1K,16,CD14 monocyte
+1K1K,17,Memory CD8 T cell
+1K1K,18,Uncalled
+1K1K,19,Memory CD8 T cell
+1K1K,20,CD16 monocyte
+1K1K,21,Uncalled
+1K1K,22,Uncalled
+1K1K,23,Memory CD4 T cell
+1K1K,24,Uncalled
+1K1K,25,Uncalled
+1K1K,26,-
+1K1K,27,Uncalled
+1K1K,28,-
+1K1K,29,Uncalled
+1K1K,30,-
+1K1K,31,-
+AIDA,0,Naive CD4 T cell
+AIDA,1,Memory CD4 T cell
+AIDA,2,Naive CD8 T cell
+AIDA,3,NK cell
+AIDA,4,Naive CD4 T cell
+AIDA,5,Memory CD8 T cell
+AIDA,6,Naive CD4 T cell
+AIDA,7,CD14 monocyte
+AIDA,8,CD14 monocyte
+AIDA,9,CD14 monocyte
+AIDA,10,-
+AIDA,11,Memory CD4 T cell
+AIDA,12,Memory CD4 T cell
+AIDA,13,CD16 monocyte
+AIDA,14,Naive B cell
+AIDA,15,Memory B cell
+AIDA,16,NK cell
+AIDA,17,CD14 monocyte
+AIDA,18,-
+AIDA,19,Memory CD8 T cell
+AIDA,20,CD14 monocyte
+AIDA,21,Naive CD8 T cell
+AIDA,22,-
+AIDA,23,Uncalled
+AIDA,24,-
+AIDA,25,NK cell
+AIDA,26,-
+AIDA,27,-
+AIDA,28,Memory CD8 T cell
+AIDA,29,CD16 monocyte
+AIDA,30,-
+AIDA,31,Uncalled
+AIDA,32,Uncalled
+AIDA,33,Uncalled
+AIDA,34,CD14 monocyte
+AIDA,35,Uncalled
+AIDA,36,CD14 monocyte
+AIDA,37,Uncalled
+AIDA,38,-
+AIDA,39,Uncalled
+AIDA,40,NK cell
+AIDA,41,-
+AIDA,42,Uncalled
+AIDA,43,Uncalled
+AIDA,44,Uncalled
+AIDA,45,Uncalled
+AIDA,46,-
+AIDA,47,Uncalled
+AIDA,48,Uncalled
+AIDA,49,Uncalled
+AIDA,50,Uncalled
+AIDA,51,Uncalled
+AIDA,52,Uncalled
+RA_ALTRA,0,Naive CD4 T cell
+RA_ALTRA,1,Naive CD4 T cell
+RA_ALTRA,2,Memory CD4 T cell
+RA_ALTRA,3,Naive CD4 T cell
+RA_ALTRA,4,Naive CD8 T cell
+RA_ALTRA,5,Memory CD8 T cell
+RA_ALTRA,6,-
+RA_ALTRA,7,-
+RA_ALTRA,8,Memory CD8 T cell
+RA_ALTRA,9,CD14 monocyte
+RA_ALTRA,10,CD14 monocyte
+RA_ALTRA,11,-
+RA_ALTRA,12,-
+RA_ALTRA,13,Memory B cell
+RA_ALTRA,14,NK cell
+RA_ALTRA,15,CD14 monocyte
+RA_ALTRA,16,-
+RA_ALTRA,17,NK cell
+RA_ALTRA,18,-
+RA_ALTRA,19,-
+RA_ALTRA,20,Uncalled
+RA_ALTRA,21,CD16 monocyte
+RA_ALTRA,22,Memory CD4 T cell
+RA_ALTRA,23,CD14 monocyte
+RA_ALTRA,24,Memory CD8 T cell
+RA_ALTRA,25,-
+RA_ALTRA,26,-
+RA_ALTRA,27,Uncalled
+RA_ALTRA,28,-
+RA_ALTRA,29,CD14 monocyte
+RA_ALTRA,30,Uncalled
+RA_ALTRA,31,-
+RA_ALTRA,32,Uncalled
+RA_ALTRA,33,Uncalled
+RA_ALTRA,34,Uncalled
+RA_ALTRA,35,Uncalled
+RA_ALTRA,36,Uncalled
+RA_ALTRA,37,Uncalled
+RA_ALTRA,38,Uncalled
+RA_ALTRA,39,Uncalled
+RA_ALTRA,40,Uncalled
+RA_ALTRA,41,Uncalled
+CIMA_1,0,Memory CD8 T cell
+CIMA_1,1,Naive CD8 T cell
+CIMA_1,2,Memory CD8 T cell
+CIMA_1,3,Naive CD4 T cell
+CIMA_1,4,Memory CD4 T cell
+CIMA_1,5,NK cell
+CIMA_1,6,Naive CD8 T cell
+CIMA_1,7,Naive CD8 T cell
+CIMA_1,8,Memory CD4 T cell
+CIMA_1,9,Uncalled
+CIMA_1,10,CD14 monocyte
+CIMA_1,11,Uncalled
+CIMA_1,12,Naive B cell
+CIMA_1,13,CD14 monocyte
+CIMA_1,14,Memory CD4 T cell
+CIMA_1,15,-
+CIMA_1,16,-
+CIMA_1,17,Memory B cell
+CIMA_1,18,-
+CIMA_1,19,CD16 monocyte
+CIMA_1,20,Memory CD8 T cell
+CIMA_1,21,-
+CIMA_1,22,NK cell
+CIMA_1,23,Memory CD8 T cell
+CIMA_1,24,-
+CIMA_1,25,Memory CD4 T cell
+CIMA_1,26,Uncalled
+CIMA_1,27,-
+CIMA_1,28,Memory CD4 T cell
+CIMA_1,29,NK cell
+CIMA_1,30,Uncalled
+CIMA_1,31,-
+CIMA_1,32,Uncalled
+CIMA_1,33,-
+CIMA_1,34,Memory CD8 T cell
+CIMA_1,35,Uncalled
+CIMA_1,36,-
+CIMA_1,37,Uncalled
+CIMA_1,38,Uncalled
+CIMA_1,39,Uncalled
+CIMA_1,40,Uncalled
+CIMA_1,41,Memory CD8 T cell
+CIMA_2,0,Naive CD4 T cell
+CIMA_2,1,Naive CD8 T cell
+CIMA_2,2,Naive CD4 T cell
+CIMA_2,3,Memory CD8 T cell
+CIMA_2,4,Memory CD8 T cell
+CIMA_2,5,Memory CD8 T cell
+CIMA_2,6,CD14 monocyte
+CIMA_2,7,NK cell
+CIMA_2,8,Memory CD8 T cell
+CIMA_2,9,-
+CIMA_2,10,CD14 monocyte
+CIMA_2,11,Memory CD4 T cell
+CIMA_2,12,Memory CD4 T cell
+CIMA_2,13,Memory B cell
+CIMA_2,14,Memory CD4 T cell
+CIMA_2,15,Memory CD8 T cell
+CIMA_2,16,Naive B cell
+CIMA_2,17,Memory CD4 T cell
+CIMA_2,18,CD16 monocyte
+CIMA_2,19,-
+CIMA_2,20,Naive B cell
+CIMA_2,21,Memory CD4 T cell
+CIMA_2,22,Uncalled
+CIMA_2,23,NK cell
+CIMA_2,24,Uncalled
+CIMA_2,25,-
+CIMA_2,26,-
+CIMA_2,27,-
+CIMA_2,28,Uncalled
+CIMA_2,29,Uncalled
+CIMA_2,30,-
+CIMA_2,31,-
+CIMA_2,32,Uncalled
+CIMA_2,33,-
+CIMA_2,34,-
+CIMA_2,35,Uncalled
+CIMA_2,36,Naive CD4 T cell
+CIMA_2,37,-
+CIMA_3,0,Naive CD4 T cell
+CIMA_3,1,-
+CIMA_3,2,Naive CD8 T cell
+CIMA_3,3,CD14 monocyte
+CIMA_3,4,NK cell
+CIMA_3,5,Uncalled
+CIMA_3,6,-
+CIMA_3,7,Memory CD8 T cell
+CIMA_3,8,Memory CD4 T cell
+CIMA_3,9,Memory CD4 T cell
+CIMA_3,10,Memory CD8 T cell
+CIMA_3,11,Memory CD4 T cell
+CIMA_3,12,-
+CIMA_3,13,Memory B cell
+CIMA_3,14,CD14 monocyte
+CIMA_3,15,Memory CD8 T cell
+CIMA_3,16,Naive CD8 T cell
+CIMA_3,17,Naive B cell
+CIMA_3,18,NK cell
+CIMA_3,19,NK cell
+CIMA_3,20,Uncalled
+CIMA_3,21,Naive B cell
+CIMA_3,22,CD16 monocyte
+CIMA_3,23,Uncalled
+CIMA_3,24,Uncalled
+CIMA_3,25,Uncalled
+CIMA_3,26,-
+CIMA_3,27,Uncalled
+CIMA_3,28,NK cell
+CIMA_3,29,Uncalled
+CIMA_3,30,-
+CIMA_3,31,Uncalled
+CIMA_3,32,-
+CIMA_4,0,-
+CIMA_4,1,-
+CIMA_4,2,Memory CD4 T cell
+CIMA_4,3,-
+CIMA_4,4,-
+CIMA_4,5,Memory CD8 T cell
+CIMA_4,6,Naive CD8 T cell
+CIMA_4,7,Uncalled
+CIMA_4,8,Naive B cell
+CIMA_4,9,Naive CD4 T cell
+CIMA_4,10,Memory CD8 T cell
+CIMA_4,11,-
+CIMA_4,12,-
+CIMA_4,13,CD14 monocyte
+CIMA_4,14,CD14 monocyte
+CIMA_4,15,Memory B cell
+CIMA_4,16,Memory CD8 T cell
+CIMA_4,17,NK cell
+CIMA_4,18,Naive CD4 T cell
+CIMA_4,19,CD16 monocyte
+CIMA_4,20,Naive CD8 T cell
+CIMA_4,21,Memory CD8 T cell
+CIMA_4,22,Uncalled
+CIMA_4,23,Uncalled
+CIMA_4,24,Uncalled
+CIMA_4,25,-
+CIMA_4,26,Uncalled
+CIMA_4,27,NK cell
+CIMA_4,28,Uncalled
+CIMA_4,29,-
+CIMA_4,30,-
+CIMA_4,31,Uncalled
+CIMA_4,32,-
+CIMA_4,33,Uncalled
+CIMA_4,34,Uncalled
+CIMA_4,35,-
+CIMA_4,36,Uncalled
+CIMA_4,37,Uncalled
+CIMA_4,38,Uncalled
+COVID_COMBAT,0,Naive CD4 T cell
+COVID_COMBAT,1,CD14 monocyte
+COVID_COMBAT,2,Memory CD8 T cell
+COVID_COMBAT,3,NK cell
+COVID_COMBAT,4,CD14 monocyte
+COVID_COMBAT,5,Memory CD4 T cell
+COVID_COMBAT,6,Naive CD4 T cell
+COVID_COMBAT,7,-
+COVID_COMBAT,8,Naive B cell
+COVID_COMBAT,9,Memory CD4 T cell
+COVID_COMBAT,10,CD14 monocyte
+COVID_COMBAT,11,Memory CD8 T cell
+COVID_COMBAT,12,-
+COVID_COMBAT,13,CD16 monocyte
+COVID_COMBAT,14,-
+COVID_COMBAT,15,CD14 monocyte
+COVID_COMBAT,16,Naive CD4 T cell
+COVID_COMBAT,17,Naive CD4 T cell
+COVID_COMBAT,18,Uncalled
+COVID_COMBAT,19,CD14 monocyte
+COVID_COMBAT,20,Memory B cell
+COVID_COMBAT,21,Uncalled
+COVID_COMBAT,22,Memory CD8 T cell
+COVID_COMBAT,23,-
+COVID_COMBAT,24,Memory CD4 T cell
+COVID_COMBAT,25,Uncalled
+COVID_COMBAT,26,Uncalled
+COVID_COMBAT,27,Uncalled
+COVID_COMBAT,28,Uncalled
+COVID_COMBAT,29,Uncalled
+COVID_COMBAT,30,NK cell
+COVID_COMBAT,31,Uncalled
+COVID_COMBAT,32,Uncalled
+COVID_COMBAT,33,Uncalled
+COVID_COMBAT,34,Uncalled
+COVID_COMBAT,35,Uncalled
+COVID_COMBAT,36,Uncalled
+COVID_COMBAT,37,-
+COVID_COMBAT,38,Uncalled
+COVID_ZSFG,0,Naive CD4 T cell
+COVID_ZSFG,1,CD14 monocyte
+COVID_ZSFG,2,CD14 monocyte
+COVID_ZSFG,3,Naive B cell
+COVID_ZSFG,4,Memory CD4 T cell
+COVID_ZSFG,5,NK cell
+COVID_ZSFG,6,CD14 monocyte
+COVID_ZSFG,7,Memory CD8 T cell
+COVID_ZSFG,8,Memory CD8 T cell
+COVID_ZSFG,9,CD16 monocyte
+COVID_ZSFG,10,-
+COVID_ZSFG,11,-
+COVID_ZSFG,12,-
+COVID_ZSFG,13,Naive CD4 T cell
+COVID_ZSFG,14,Memory B cell
+COVID_ZSFG,15,CD14 monocyte
+COVID_ZSFG,16,NK cell
+COVID_ZSFG,17,-
+COVID_ZSFG,18,Uncalled
+COVID_ZSFG,19,Uncalled
+COVID_ZSFG,20,-
+COVID_ZSFG,21,Uncalled
+COVID_ZSFG,22,NK cell
+COVID_ZSFG,23,-
+COVID_ZSFG,24,Uncalled
+COVID_ZSFG,25,Uncalled
+COVID_ZSFG,26,Uncalled
+COVID_ZSFG,27,CD14 monocyte
+COVID_ZSFG,28,NK cell
+COVID_ZSFG,29,-
+COVID_ZSFG,30,Uncalled
+COVID_ZSFG,31,-
+COVID_ZSFG,32,Uncalled
+COVID_ZSFG,33,Uncalled
+COVID_ZSFG,34,Uncalled
+COVID_ZSFG,35,-
+COVID_ZSFG,36,Uncalled
+COVID_ZSFG,37,Naive CD8 T cell
+COVID_ZSFG,38,-
+COVID_ZSFG,39,-
+COVID_ZSFG,40,-
+COVID_ZSFG,41,Uncalled
+COVID_ZSFG,42,Uncalled
+COVID_ZSFG,43,-
+COVID_ZSFG,44,-
+COVID_ZSFG,45,Naive B cell
+COVID_ZSFG,46,Uncalled
+COVID_SC4,0,CD14 monocyte
+COVID_SC4,1,NK cell
+COVID_SC4,2,Memory CD8 T cell
+COVID_SC4,3,CD14 monocyte
+COVID_SC4,4,Naive B cell
+COVID_SC4,5,Naive CD4 T cell
+COVID_SC4,6,Memory CD4 T cell
+COVID_SC4,7,Memory CD8 T cell
+COVID_SC4,8,Naive CD4 T cell
+COVID_SC4,9,CD14 monocyte
+COVID_SC4,10,Memory B cell
+COVID_SC4,11,Naive B cell
+COVID_SC4,12,Uncalled
+COVID_SC4,13,Memory CD8 T cell
+COVID_SC4,14,Memory CD4 T cell
+COVID_SC4,15,CD14 monocyte
+COVID_SC4,16,Naive CD8 T cell
+COVID_SC4,17,Uncalled
+COVID_SC4,18,Uncalled
+COVID_SC4,19,Memory CD8 T cell
+COVID_SC4,20,CD16 monocyte
+COVID_SC4,21,Uncalled
+COVID_SC4,22,Memory B cell
+COVID_SC4,23,-
+COVID_SC4,24,Uncalled
+COVID_SC4,25,Memory CD4 T cell
+COVID_SC4,26,Uncalled
+COVID_SC4,27,CD14 monocyte
+COVID_SC4,28,-
+COVID_SC4,29,Uncalled
+COVID_SC4,30,Uncalled
+COVID_SC4,31,Uncalled
+COVID_SC4,32,Uncalled
+COVID_SC4,33,CD14 monocyte
+COVID_SC4,34,CD14 monocyte
+COVID_SC4,36,Uncalled
+COVID_SC4,37,Uncalled
+COVID_SC4,38,Naive B cell
+COVID_SC4,39,Uncalled
+COVID_SC4,40,-
+COVID_SC4,41,-
+COVID_SC4,42,Uncalled
+COVID_SC4,43,Uncalled
+COVID_SC4,44,Uncalled
+COVID_SC4,45,Uncalled
+COVID_SC4,46,Uncalled
+COVID_SC4,47,Uncalled
+COVID_SC4,48,Uncalled
+COVID_SC4,49,Uncalled
+COVID_SC4,50,Uncalled
+COVID_Cambridge,0,Memory CD8 T cell
+COVID_Cambridge,1,Memory CD4 T cell
+COVID_Cambridge,2,Naive B cell
+COVID_Cambridge,3,NK cell
+COVID_Cambridge,4,-
+COVID_Cambridge,5,CD14 monocyte
+COVID_Cambridge,6,CD14 monocyte
+COVID_Cambridge,7,-
+COVID_Cambridge,8,CD14 monocyte
+COVID_Cambridge,9,Naive CD8 T cell
+COVID_Cambridge,10,Memory CD8 T cell
+COVID_Cambridge,11,CD16 monocyte
+COVID_Cambridge,12,NK cell
+COVID_Cambridge,13,Uncalled
+COVID_Cambridge,14,Memory B cell
+COVID_Cambridge,15,Uncalled
+COVID_Cambridge,16,NK cell
+COVID_Cambridge,17,-
+COVID_Cambridge,18,CD14 monocyte
+COVID_Cambridge,19,NK cell
+COVID_Cambridge,20,CD14 monocyte
+COVID_Cambridge,21,CD14 monocyte
+COVID_Cambridge,22,Uncalled
+COVID_Cambridge,23,Uncalled
+COVID_Cambridge,24,Uncalled
+COVID_Cambridge,25,Uncalled
+COVID_Cambridge,26,Memory CD8 T cell
+COVID_Cambridge,27,-
+COVID_Cambridge,28,Uncalled
+COVID_Cambridge,29,Uncalled
+COVID_Cambridge,30,NK cell
+COVID_Cambridge,31,Uncalled
+COVID_Cambridge,32,Uncalled
+COVID_Cambridge,33,Uncalled
+COVID_Cambridge,34,Uncalled
+COVID_Cambridge,35,Uncalled
+COVID_Cambridge,36,-
+COVID_Cambridge,37,-
+COVID_Cambridge,38,-
+COVID_Cambridge,39,Memory CD8 T cell
+COVID_Cambridge,40,CD14 monocyte
+COVID_Cambridge,41,Uncalled
+COVID_Cambridge,42,Uncalled
+COVID_Cambridge,43,-
+COVID_Cambridge,44,Uncalled
+COVID_Pediatric,0,Naive CD4 T cell
+COVID_Pediatric,1,Naive CD4 T cell
+COVID_Pediatric,2,Memory CD4 T cell
+COVID_Pediatric,3,Naive B cell
+COVID_Pediatric,4,NK cell
+COVID_Pediatric,5,Memory CD8 T cell
+COVID_Pediatric,6,Naive CD8 T cell
+COVID_Pediatric,7,CD14 monocyte
+COVID_Pediatric,8,CD14 monocyte
+COVID_Pediatric,9,Naive CD4 T cell
+COVID_Pediatric,10,NK cell
+COVID_Pediatric,11,-
+COVID_Pediatric,12,Uncalled
+COVID_Pediatric,13,Memory CD8 T cell
+COVID_Pediatric,14,Naive B cell
+COVID_Pediatric,15,Naive CD8 T cell
+COVID_Pediatric,16,Memory B cell
+COVID_Pediatric,17,CD16 monocyte
+COVID_Pediatric,18,-
+COVID_Pediatric,19,CD14 monocyte
+COVID_Pediatric,20,-
+COVID_Pediatric,21,Naive CD4 T cell
+COVID_Pediatric,22,-
+COVID_Pediatric,23,Uncalled
+COVID_Pediatric,24,Uncalled
+COVID_Pediatric,25,Uncalled
+COVID_Pediatric,26,Memory CD8 T cell
+COVID_Pediatric,27,Uncalled
+COVID_Pediatric,28,Uncalled
+COVID_Pediatric,29,Uncalled
+COVID_Pediatric,30,Memory B cell
+COVID_Pediatric,31,Uncalled
+COVID_Pediatric,32,Uncalled
+COVID_Pediatric,33,Uncalled
+COVID_Pediatric,34,-
+COVID_Pediatric,35,Uncalled
+COVID_Pediatric,36,Uncalled
+COVID_Pediatric,37,Uncalled
+COVID_Pediatric,38,-
+COVID_Pediatric,39,-
+COVID_Pediatric,40,-
+COVID_Pediatric,41,-
+SLE_Pediatric,0,Naive CD4 T cell
+SLE_Pediatric,1,Naive B cell
+SLE_Pediatric,2,Naive CD4 T cell
+SLE_Pediatric,3,Memory CD8 T cell
+SLE_Pediatric,4,Memory CD4 T cell
+SLE_Pediatric,5,Naive CD8 T cell
+SLE_Pediatric,6,-
+SLE_Pediatric,7,NK cell
+SLE_Pediatric,8,Naive CD8 T cell
+SLE_Pediatric,9,CD14 monocyte
+SLE_Pediatric,10,CD14 monocyte
+SLE_Pediatric,11,Memory CD4 T cell
+SLE_Pediatric,12,Uncalled
+SLE_Pediatric,13,Memory B cell
+SLE_Pediatric,14,CD14 monocyte
+SLE_Pediatric,15,CD14 monocyte
+SLE_Pediatric,16,Memory CD4 T cell
+SLE_Pediatric,17,Naive CD8 T cell
+SLE_Pediatric,18,Uncalled
+SLE_Pediatric,19,CD16 monocyte
+SLE_Pediatric,20,-
+SLE_Pediatric,21,Memory CD8 T cell
+SLE_Pediatric,22,Uncalled
+SLE_Pediatric,23,Uncalled
+SLE_Pediatric,24,NK cell
+SLE_Pediatric,25,Uncalled
+SLE_Pediatric,26,Uncalled
+SLE_Pediatric,27,-
+SLE_Pediatric,28,CD14 monocyte
+SLE_Pediatric,29,Uncalled
+SLE_Pediatric,30,Uncalled
+SLE_Pediatric,31,Uncalled
+SLE_Pediatric,32,Uncalled
+SLE_Pediatric,33,Uncalled
+SLE_Pediatric,34,Memory CD8 T cell
+SLE_Pediatric,35,Uncalled
+HIHA,19,Uncalled
+HIHA,26,Uncalled
+HIHA,29,Uncalled
+HIHA,31,Uncalled
+HIHA,33,Uncalled
+HIHA,34,Uncalled
+HIHA,36,Uncalled
+HIHA,37,Uncalled
+ImmOfAging_1,0,Naive CD4 T cell
+ImmOfAging_1,1,Naive CD4 T cell
+ImmOfAging_1,2,NK cell
+ImmOfAging_1,3,Memory CD8 T cell
+ImmOfAging_1,4,Naive B cell
+ImmOfAging_1,5,Naive CD8 T cell
+ImmOfAging_1,6,Memory CD4 T cell
+ImmOfAging_1,7,Naive CD4 T cell
+ImmOfAging_1,8,Memory CD8 T cell
+ImmOfAging_1,9,Memory CD4 T cell
+ImmOfAging_1,10,-
+ImmOfAging_1,11,CD14 monocyte
+ImmOfAging_1,12,Memory CD4 T cell
+ImmOfAging_1,13,NK cell
+ImmOfAging_1,14,Naive CD4 T cell
+ImmOfAging_1,15,CD14 monocyte
+ImmOfAging_1,16,NK cell
+ImmOfAging_1,17,Memory B cell
+ImmOfAging_1,18,CD14 monocyte
+ImmOfAging_1,19,Uncalled
+ImmOfAging_1,20,Uncalled
+ImmOfAging_1,21,CD16 monocyte
+ImmOfAging_1,22,-
+ImmOfAging_1,23,Memory CD8 T cell
+ImmOfAging_1,24,Memory B cell
+ImmOfAging_1,25,-
+ImmOfAging_1,26,Uncalled
+ImmOfAging_1,27,Uncalled
+ImmOfAging_1,28,Uncalled
+ImmOfAging_1,29,Memory B cell
+ImmOfAging_1,30,Uncalled
+ImmOfAging_1,31,Uncalled
+ImmOfAging_1,32,Uncalled
+ImmOfAging_1,33,Uncalled
+ImmOfAging_1,34,Uncalled
+ImmOfAging_1,35,Uncalled
+ImmOfAging_1,36,Uncalled
+ImmOfAging_1,37,Memory CD8 T cell
+ImmOfAging_1,38,Uncalled
+ImmOfAging_1,39,Uncalled
+ImmOfAging_1,40,NK cell
+ImmOfAging_1,41,Uncalled
+ImmOfAging_1,42,Uncalled
+ImmOfAging_1,43,Uncalled
+ImmOfAging_2,0,Naive B cell
+ImmOfAging_2,1,NK cell
+ImmOfAging_2,2,Naive CD4 T cell
+ImmOfAging_2,3,Naive CD4 T cell
+ImmOfAging_2,4,Memory CD8 T cell
+ImmOfAging_2,5,Naive CD4 T cell
+ImmOfAging_2,6,Memory CD4 T cell
+ImmOfAging_2,7,Naive CD8 T cell
+ImmOfAging_2,8,NK cell
+ImmOfAging_2,9,CD14 monocyte
+ImmOfAging_2,10,Naive CD4 T cell
+ImmOfAging_2,11,Memory CD8 T cell
+ImmOfAging_2,12,CD14 monocyte
+ImmOfAging_2,13,Memory CD4 T cell
+ImmOfAging_2,14,Memory CD4 T cell
+ImmOfAging_2,15,-
+ImmOfAging_2,16,NK cell
+ImmOfAging_2,17,Memory CD8 T cell
+ImmOfAging_2,18,-
+ImmOfAging_2,19,-
+ImmOfAging_2,20,Memory B cell
+ImmOfAging_2,21,Uncalled
+ImmOfAging_2,22,CD16 monocyte
+ImmOfAging_2,23,Memory CD4 T cell
+ImmOfAging_2,24,Memory B cell
+ImmOfAging_2,25,Uncalled
+ImmOfAging_2,26,CD14 monocyte
+ImmOfAging_2,27,Uncalled
+ImmOfAging_2,28,Uncalled
+ImmOfAging_2,29,Naive B cell
+ImmOfAging_2,30,Memory B cell
+ImmOfAging_2,31,Uncalled
+ImmOfAging_2,32,Uncalled
+ImmOfAging_2,33,Uncalled
+ImmOfAging_2,34,-
+ImmOfAging_2,35,CD14 monocyte
+ImmOfAging_2,36,Uncalled
+ImmOfAging_2,37,-
+ImmOfAging_2,38,Uncalled
+ImmOfAging_2,39,-
+ImmOfAging_2,40,Uncalled
+ImmOfAging_2,41,NK cell
+ImmOfAging_2,42,Uncalled
+ImmOfAging_2,43,
+ImmOfAging_2,44,Naive B cell
+ImmOfAging_2,45,Uncalled
+ImmOfAging_2,46,Uncalled
+ImmOfAging_2,47,Uncalled
+ImmOfAging_2,48,Uncalled
+ImmOfAging_2,49,Uncalled
+ImmOfAging_2,50,Uncalled
+ImmOfAging_3,0,Naive CD4 T cell
+ImmOfAging_3,1,Naive B cell
+ImmOfAging_3,2,Naive CD4 T cell
+ImmOfAging_3,3,NK cell
+ImmOfAging_3,4,Memory CD8 T cell
+ImmOfAging_3,5,NK cell
+ImmOfAging_3,6,Naive CD8 T cell
+ImmOfAging_3,7,Naive CD4 T cell
+ImmOfAging_3,8,CD14 monocyte
+ImmOfAging_3,9,Memory CD4 T cell
+ImmOfAging_3,10,Memory CD4 T cell
+ImmOfAging_3,11,-
+ImmOfAging_3,12,CD14 monocyte
+ImmOfAging_3,13,Memory CD8 T cell
+ImmOfAging_3,14,-
+ImmOfAging_3,15,-
+ImmOfAging_3,16,Memory CD8 T cell
+ImmOfAging_3,17,Memory CD4 T cell
+ImmOfAging_3,20,-
+ImmOfAging_3,21,-
+ImmOfAging_3,22,Memory B cell
+ImmOfAging_3,23,Uncalled
+ImmOfAging_3,24,Uncalled
+ImmOfAging_3,25,CD16 monocyte
+ImmOfAging_3,26,Uncalled
+ImmOfAging_3,27,Uncalled
+ImmOfAging_3,28,Uncalled
+ImmOfAging_3,29,Memory B cell
+ImmOfAging_3,30,Uncalled
+ImmOfAging_3,31,Memory CD4 T cell
+ImmOfAging_3,32,-
+ImmOfAging_3,33,-
+ImmOfAging_3,34,Naive B cell
+ImmOfAging_3,35,NK cell
+ImmOfAging_3,36,Naive CD4 T cell
+ImmOfAging_3,37,CD14 monocyte
+ImmOfAging_3,38,Uncalled
+ImmOfAging_3,39,Uncalled
+ImmOfAging_3,40,Uncalled
+ImmOfAging_3,41,NK cell
+ImmOfAging_3,42,Uncalled
+ImmOfAging_3,43,NK cell
+ImmOfAging_3,44,Uncalled
+ImmOfAging_3,45,Uncalled
+ImmOfAging_3,46,Uncalled
+InflammationAtlas,0,Memory CD4 T cell
+InflammationAtlas,1,Naive CD4 T cell
+InflammationAtlas,2,Memory CD4 T cell
+InflammationAtlas,3,-
+InflammationAtlas,4,-
+InflammationAtlas,5,NK cell
+InflammationAtlas,6,CD14 monocyte
+InflammationAtlas,7,Naive B cell
+InflammationAtlas,8,Memory CD8 T cell
+InflammationAtlas,9,-
+InflammationAtlas,10,Memory CD8 T cell
+InflammationAtlas,11,CD14 monocyte
+InflammationAtlas,12,CD14 monocyte
+InflammationAtlas,13,CD14 monocyte
+InflammationAtlas,14,NK cell
+InflammationAtlas,15,CD16 monocyte
+InflammationAtlas,16,-
+InflammationAtlas,17,Memory B cell
+InflammationAtlas,18,CD14 monocyte
+InflammationAtlas,19,Uncalled
+InflammationAtlas,20,Uncalled
+InflammationAtlas,21,-
+InflammationAtlas,22,Uncalled
+InflammationAtlas,23,Uncalled
+InflammationAtlas,24,NK cell
+InflammationAtlas,25,Uncalled
+InflammationAtlas,26,Memory CD8 T cell
+InflammationAtlas,27,Memory CD8 T cell
+InflammationAtlas,28,CD14 monocyte
+InflammationAtlas,29,CD14 monocyte
+InflammationAtlas,30,CD14 monocyte
+InflammationAtlas,31,Uncalled
+InflammationAtlas,32,CD14 monocyte
+InflammationAtlas,33,Uncalled
+InflammationAtlas,34,-
+InflammationAtlas,35,Uncalled
+InflammationAtlas,36,Uncalled
+InflammationAtlas,37,-
+InflammationAtlas,38,-
+InflammationAtlas,39,Uncalled
+InflammationAtlas,40,Naive CD4 T cell
+InflammationAtlas,42,Uncalled
+SLE_CLUES,0,Naive B cell
+SLE_CLUES,1,CD14 monocyte
+SLE_CLUES,2,CD14 monocyte
+SLE_CLUES,3,-
+SLE_CLUES,4,-
+SLE_CLUES,5,Naive CD8 T cell
+SLE_CLUES,6,Memory CD4 T cell
+SLE_CLUES,7,Memory CD8 T cell
+SLE_CLUES,8,NK cell
+SLE_CLUES,9,CD14 monocyte
+SLE_CLUES,10,-
+SLE_CLUES,11,-
+SLE_CLUES,12,CD16 monocyte
+SLE_CLUES,13,CD14 monocyte
+SLE_CLUES,14,Memory B cell
+SLE_CLUES,15,-
+SLE_CLUES,16,NK cell
+SLE_CLUES,17,Uncalled
+SLE_CLUES,18,Uncalled
+SLE_CLUES,19,-
+SLE_CLUES,20,Uncalled
+SLE_CLUES,21,Uncalled
+SLE_CLUES,22,Memory B cell
+SLE_CLUES,23,-
+SLE_CLUES,24,-
+SLE_CLUES,25,Uncalled
+SLE_CLUES,26,Uncalled
+SLE_CLUES,27,Uncalled
+SLE_CLUES,28,Uncalled
+SLE_CLUES,29,Uncalled
+SLE_CLUES,30,Uncalled
+SLE_CLUES,31,-
+SLE_CLUES,32,Uncalled

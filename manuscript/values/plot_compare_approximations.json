@@ -1,0 +1,20 @@
+{
+  "approximation_frac_below_tenth": {
+    "value": 99.96000000000001,
+    "rendered": "99.96",
+    "fmt": "{:.2f}",
+    "note": "Percent of combinations whose two posterior medians differ by under a tenth of the posterior SD",
+    "source": "supp_code/plot_compare_approximations.py",
+    "line": 88,
+    "recorded": "2026-12-16T00:44:47"
+  },
+  "approximation_ratio_upper": {
+    "value": 0.06771285185066891,
+    "rendered": "0.07",
+    "fmt": "{:.2f}",
+    "note": "99th percentile of |binomial - exact posterior median| / posterior SD",
+    "source": "supp_code/plot_compare_approximations.py",
+    "line": 91,
+    "recorded": "2026-12-16T00:44:47"
+  }
+}

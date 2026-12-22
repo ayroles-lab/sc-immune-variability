@@ -1,0 +1,155 @@
+{
+  "xci_dlogb_p": {
+    "value": 0.2378776633642925,
+    "rendered": "0.24",
+    "fmt": "{:.2f}",
+    "note": "Mann-Whitney p, escape against inactivated, shift in log_b",
+    "source": "supp_code/x_inactivation_escape.py",
+    "line": 215,
+    "recorded": "2026-12-16T00:45:23"
+  },
+  "xci_dlogk_p_exp": {
+    "value": 12,
+    "rendered": "12",
+    "fmt": "{:d}",
+    "note": "order of magnitude of the Mann-Whitney p, escape against inactivated, shift in log_k",
+    "source": "supp_code/x_inactivation_escape.py",
+    "line": 213,
+    "recorded": "2026-12-16T00:45:23"
+  },
+  "xci_escape_dlogb": {
+    "value": 0.009140625000000017,
+    "rendered": "0.01",
+    "fmt": "{:.2f}",
+    "note": "median female - male shift in log burst size, escape genes",
+    "source": "supp_code/x_inactivation_escape.py",
+    "line": 209,
+    "recorded": "2026-12-16T00:45:22"
+  },
+  "xci_escape_dlogk": {
+    "value": 0.1918863636363637,
+    "rendered": "0.19",
+    "fmt": "{:.2f}",
+    "note": "median female - male shift in log burst frequency, escape genes",
+    "source": "supp_code/x_inactivation_escape.py",
+    "line": 205,
+    "recorded": "2026-12-16T00:45:22"
+  },
+  "xci_escape_genes": {
+    "value": 36,
+    "rendered": "36",
+    "fmt": "{:d}",
+    "note": "escape genes with a female - male shift",
+    "source": "supp_code/x_inactivation_escape.py",
+    "line": 202,
+    "recorded": "2026-12-16T00:45:22"
+  },
+  "xci_expected_dlogk": {
+    "value": 0.28517894223366247,
+    "rendered": "0.29",
+    "fmt": "{:.2f}",
+    "note": "shift in log burst frequency expected from that Xi/Xa ratio",
+    "source": "supp_code/x_inactivation_escape.py",
+    "line": 219,
+    "recorded": "2026-12-16T00:45:23"
+  },
+  "xci_inactive_dlogb": {
+    "value": -0.009812499999999974,
+    "rendered": "-0.01",
+    "fmt": "{:.2f}",
+    "note": "median female - male shift in log burst size, inactivated genes",
+    "source": "supp_code/x_inactivation_escape.py",
+    "line": 211,
+    "recorded": "2026-12-16T00:45:22"
+  },
+  "xci_inactive_dlogk": {
+    "value": 0.007749999999999983,
+    "rendered": "0.01",
+    "fmt": "{:.2f}",
+    "note": "median female - male shift in log burst frequency, inactivated genes",
+    "source": "supp_code/x_inactivation_escape.py",
+    "line": 207,
+    "recorded": "2026-12-16T00:45:22"
+  },
+  "xci_inactive_genes": {
+    "value": 289,
+    "rendered": "289",
+    "fmt": "{:d}",
+    "note": "X-inactivated genes with a female - male shift",
+    "source": "supp_code/x_inactivation_escape.py",
+    "line": 203,
+    "recorded": "2026-12-16T00:45:22"
+  },
+  "xci_matched_autosomal_dlogb": {
+    "value": 0.009624999999999773,
+    "rendered": "0.01",
+    "fmt": "{:.2f}",
+    "note": "median female - male shift in log burst size, mean-matched autosomal genes",
+    "source": "supp_code/x_inactivation_escape.py",
+    "line": 251,
+    "recorded": "2026-12-16T00:45:23"
+  },
+  "xci_matched_autosomal_dlogb_p": {
+    "value": 0.6472115773170464,
+    "rendered": "0.65",
+    "fmt": "{:.2f}",
+    "note": "Mann-Whitney p, escape against mean-matched autosomal genes, shift in log_b",
+    "source": "supp_code/x_inactivation_escape.py",
+    "line": 253,
+    "recorded": "2026-12-16T00:45:23"
+  },
+  "xci_matched_autosomal_dlogk": {
+    "value": 0.12134374999999989,
+    "rendered": "0.12",
+    "fmt": "{:.2f}",
+    "note": "median female - male shift in log burst frequency, mean-matched autosomal genes",
+    "source": "supp_code/x_inactivation_escape.py",
+    "line": 249,
+    "recorded": "2026-12-16T00:45:23"
+  },
+  "xci_matched_autosomal_genes": {
+    "value": 254,
+    "rendered": "254",
+    "fmt": "{:,d}",
+    "note": "autosomal genes whose female - male log_mu shift lies in the escape genes' interquartile range",
+    "source": "supp_code/x_inactivation_escape.py",
+    "line": 247,
+    "recorded": "2026-12-16T00:45:23"
+  },
+  "xci_min_donors_per_sex": {
+    "value": 10,
+    "rendered": "10",
+    "fmt": "{:d}",
+    "note": "individuals of each sex an (atlas, cell type, gene) needs to give a female - male shift",
+    "source": "supp_code/x_inactivation_escape.py",
+    "line": 200,
+    "recorded": "2026-12-16T00:45:22"
+  },
+  "xci_par_dlogk": {
+    "value": -0.05548611111111116,
+    "rendered": "-0.06",
+    "fmt": "{:.2f}",
+    "note": "median female - male shift in log burst frequency, pseudoautosomal genes",
+    "source": "supp_code/x_inactivation_escape.py",
+    "line": 222,
+    "recorded": "2026-12-16T00:45:23"
+  },
+  "xci_par_genes": {
+    "value": 15,
+    "rendered": "15",
+    "fmt": "{:d}",
+    "note": "pseudoautosomal genes with a female - male shift",
+    "source": "supp_code/x_inactivation_escape.py",
+    "line": 221,
+    "recorded": "2026-12-16T00:45:23"
+  },
+  "xci_xi_to_xa_pct": {
+    "value": 33.0,
+    "rendered": "33",
+    "fmt": "{:.0f}",
+    "note": "mean inactive-X expression at escape genes as a percent of active-X expression (Tukiainen 2017)",
+    "source": "supp_code/x_inactivation_escape.py",
+    "line": 217,
+    "recorded": "2026-12-16T00:45:23"
+  }
+}

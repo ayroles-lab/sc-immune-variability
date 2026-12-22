@@ -1,0 +1,29 @@
+{
+  "link_hits": {
+    "value": 67,
+    "rendered": "67",
+    "fmt": "{:,}",
+    "note": "(KO, gene) links at FDR < 0.1, raw effect on v",
+    "source": "main_code/06_true_links.py",
+    "line": 608,
+    "recorded": "2026-12-16T14:52:27"
+  },
+  "links_single_donor": {
+    "value": 1985883,
+    "rendered": "1,985,883",
+    "fmt": "{:,}",
+    "note": "(KO, gene) links the library gave to only one donor",
+    "source": "main_code/06_true_links.py",
+    "line": 438,
+    "recorded": "2026-12-16T14:49:52"
+  },
+  "links_tested": {
+    "value": 595676,
+    "rendered": "595,676",
+    "fmt": "{:,}",
+    "note": "(KO, gene) links at Rest with at least two donors",
+    "source": "main_code/06_true_links.py",
+    "line": 436,
+    "recorded": "2026-12-16T14:49:52"
+  }
+}

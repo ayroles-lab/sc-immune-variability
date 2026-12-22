@@ -1,0 +1,56 @@
+{
+  "ct_specific_equal_n_cell_types": {
+    "value": 8,
+    "rendered": "8",
+    "fmt": "{:d}",
+    "note": "cell types with enough atlases at the cell-count floor to enter the equal-count check",
+    "source": "supp_code/cell_type_specific_variability.py",
+    "line": 399,
+    "recorded": "2026-12-16T00:45:16"
+  },
+  "ct_specific_equal_n_max": {
+    "value": 125,
+    "rendered": "125",
+    "fmt": "{:d}",
+    "note": "largest per-(dataset, cell type) cell count kept in the equal-count refit",
+    "source": "supp_code/cell_type_specific_variability.py",
+    "line": 397,
+    "recorded": "2026-12-16T00:45:15"
+  },
+  "ct_specific_equal_n_sign_pct": {
+    "value": 70.65040650406505,
+    "rendered": "71",
+    "fmt": "{:.0f}",
+    "note": "percent of significant contrasts that keep their sign in the near-equal cell count refit",
+    "source": "supp_code/cell_type_specific_variability.py",
+    "line": 394,
+    "recorded": "2026-12-16T00:45:15"
+  },
+  "ct_specific_equal_n_spearman": {
+    "value": 0.5828447556132106,
+    "rendered": "0.58",
+    "fmt": "{:.2f}",
+    "note": "Spearman correlation of the full contrast with its refit on near-equal cell counts",
+    "source": "supp_code/cell_type_specific_variability.py",
+    "line": 391,
+    "recorded": "2026-12-16T00:45:15"
+  },
+  "ct_specific_min_datasets": {
+    "value": 3,
+    "rendered": "3",
+    "fmt": "{:d}",
+    "note": "healthy atlases a (gene, cell type) contrast needs to be tested",
+    "source": "supp_code/cell_type_specific_variability.py",
+    "line": 303,
+    "recorded": "2026-12-16T00:45:12"
+  },
+  "ct_specific_min_samples": {
+    "value": 20,
+    "rendered": "20",
+    "fmt": "{:d}",
+    "note": "individuals carrying the focal cell type a dataset needs to contribute a contrast",
+    "source": "supp_code/cell_type_specific_variability.py",
+    "line": 301,
+    "recorded": "2026-12-16T00:45:12"
+  }
+}
